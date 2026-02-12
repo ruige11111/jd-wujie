@@ -18,7 +18,7 @@ const mergeResult = {
         'process.env.WORKFLOW_URL': JSON.stringify('http://oxygenflow-pre.jd.com'),
         'process.env.MCP_URL': JSON.stringify('https://pre-mcp-man.jd.com/mcp/hub'),
         'process.env.SSO_BASE_URL': JSON.stringify('http://ssa.jd.com'),
-        'process.env.EVAL_URL': JSON.stringify('http://pre-oxygen-label.jd.com/'),
+        'process.env.EVAL_URL': JSON.stringify('//pre-oxygen-label.jd.com/'),
       }),
     ],
   },

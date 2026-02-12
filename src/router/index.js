@@ -1,6 +1,8 @@
 import ErrorBoundary from '@/components/ErrorBoundary/index.js'
 import Layout from '@/layout/index.js'
 import AgentDetail from '@/pages/Work/Agent/components/AgentDetail/index.js'
+// 评估标注同步导入，避免切回时懒加载 chunk 依赖丢失导致 "reading 'call'" 报错
+import Evaluation from '@/pages/Work/Evaluation/index.js'
 import { Spin } from 'antd'
 import { lazy, Suspense } from 'react'
 import { createBrowserRouter, Navigate } from 'react-router-dom'
@@ -38,8 +40,7 @@ const MCPManagement = lazy(() => import('@/pages/BackgroundManagement/MCP/index.
 const ModelSquare = lazy(() => import('@/pages/ComponentPreparation/ModelSquare/index.js'))
 const GrayscaleList = lazy(() => import('@/pages/Grayscale/index.js'))
 const Demo = lazy(() => import('@/pages/Demo/index.js'))
-const Evaluation = lazy(() => import('@/pages/Work/Evaluation/index.js'))
-
+// const Evaluation = lazy(() => import('@/pages/Work/Evaluation/index.js'))
 const SuspenseWrapper = ({ component: Component }) => (
   <ErrorBoundary>
     <Suspense

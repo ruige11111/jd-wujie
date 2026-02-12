@@ -16,7 +16,9 @@ import zhCN from '@jd/jdesign-react/es/locale/zh_CN'
 import '@jd/jdesign-react/dist/jdr.min.css'
 import '@/less/jdesign-theme-overrides.less'
 import '@jd/jdesign-react-pro/dist/jdesign-pro.min.css'
+import microApp from '@/assets/index.min.js'
 dayjs.locale('zh-cn')
+microApp.start()
 
 // 全局处理运行时错误，仅提示不显示覆盖层
 window.addEventListener(

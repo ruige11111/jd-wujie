@@ -66,7 +66,13 @@ const MenuItem = ({ item, onCollapsed }) => {
   const navigate = useNavigate()
   const handleGoPage = () => {
     if (!item.noJump) {
-      navigate(item.url)
+      // 评估标注等子应用：每次点击整体刷新页面，使 micro-app 重新挂载
+      if (item.resetSubAppOnClick) {
+        // window.location.href = item.url
+        navigate(item.url, { state: { subAppHome: Date.now() }, replace: true })
+      } else {
+        navigate(item.url)
+      }
     }
   }
   return (
@@ -365,11 +371,12 @@ const NewSideMenu = () => {
             label: '评测管理',
             children: [
               {
-                key: 'evaluation',
+                key: 'evaluationTask',
                 icon: MenuAbOutlined,
                 url: '/work/eval',
                 label: '评估标注',
                 tooltip: collapsed,
+                resetSubAppOnClick: true,
               },
             ],
             line: collapsed,
