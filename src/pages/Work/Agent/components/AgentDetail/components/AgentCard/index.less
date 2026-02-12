@@ -1,0 +1,51 @@
+.content {
+  background-color: rgba(247, 248, 250, 1);
+  opacity: 1;
+  border-radius: 8px;
+  padding: 20px;
+
+  .viewWrapper {
+    .view {
+      margin-top: 10px;
+      border-radius: 8px;
+      width: 100%;
+      padding: 10px 15px;
+      border: 1px solid #ededec;
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+      .tag {
+        margin-bottom: 10px;
+      }
+    }
+  }
+  .copy {
+    display: flex;
+    justify-content: space-between;
+    > p {
+      color: #999;
+    }
+  }
+}
+
+// 与其他组件保持一致的样式
+:global {
+  .jd-typography-title {
+    margin-bottom: 16px;
+    margin-top: 0;
+  }
+  .markdown-body div {
+    background-color: rgba(247, 248, 250, 1) !important;
+  }
+  .markdown-body code {
+    background-color: rgba(247, 248, 250, 1) !important;
+  }
+  .markdown-body pre {
+    background-color: rgba(247, 248, 250, 1) !important;
+  }
+  .anticon-copy {
+    &:hover {
+      color: #515357;
+    }
+  }
+}

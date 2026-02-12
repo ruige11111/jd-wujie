@@ -1,0 +1,102 @@
+.user-info {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #666;
+  overflow: hidden;
+
+  .user-avatars {
+    display: flex;
+    align-items: center;
+    .user-avatar-wrapper {
+      margin-left: -4px;
+      &:first-child {
+        margin-left: 0;
+      }
+    }
+
+    .user-avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 500;
+      color: #fff;
+      border: 1px solid #fff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .default-avatar {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      margin-right: 4px;
+    }
+
+    .more-users {
+      font-size: 10px;
+      margin-left: -4px;
+      .user-avatar {
+        color: rgba(81, 83, 87, 1);
+      }
+    }
+  }
+
+  .user-names {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+    color: #666;
+  }
+  .one-user-names {
+    margin-left: 5px;
+    color: rgba(38, 38, 38, 1);
+    font-size: 12px;
+    font-family: PingFang-SC;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0px;
+  }
+}
+:global {
+  .all-users-title {
+    color: rgba(38, 38, 38, 1);
+    font-size: 14px;
+    font-family: PingFang-SC;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 0px;
+    padding: 16px 20px 8px;
+  }
+  .all-users {
+    width: 286px;
+    height: 130px;
+    overflow-y: scroll;
+    padding: 8px 20px 16px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .all-users-item-wrapper {
+    .all-users-name {
+      width: 100px;
+      height: 32px;
+      padding: 0 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      box-sizing: border-box;
+      border: 1px solid rgba(181, 181, 181, 1);
+      border-radius: 4px;
+      background: #fff;
+      cursor: pointer;
+      opacity: 1;
+      margin-bottom: 8px;
+    }
+  }
+}

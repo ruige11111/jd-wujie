@@ -1,0 +1,23 @@
+.uploadWrapper {
+  position: relative;
+  display: inline-block;
+
+  :global {
+    .anticon-delete {
+      position: absolute;
+      right: -6px;
+      top: -8px;
+      display: block;
+      color: #666;
+      font-size: 20px;
+    }
+  }
+
+  &:hover {
+    :global {
+      .anticon-delete {
+        display: block;
+      }
+    }
+  }
+}

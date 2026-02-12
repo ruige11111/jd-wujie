@@ -1,0 +1,227 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+dialog,
+input {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  // 样式会导致表格对不齐 bug
+  // vertical-align: baseline;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  box-sizing: border-box;
+  font-family:
+    'PingFang SC', 'Hiragino Sans GB', 'Heiti SC', 'Microsoft YaHei', 'WenQuanYi Micro Hei';
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  background-color: #fff;
+}
+
+/* ios默认文本框阴影 */
+input[type='text'],
+textarea {
+  -webkit-appearance: none;
+}
+
+/* 低版本安卓文本框层级问题 */
+input:focus {
+  -webkit-user-modify: read-write-plaintext-only;
+}
+
+ol,
+ul,
+li,
+menu {
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+html {
+  -webkit-text-size-adjust: none;
+  -ms-text-size-adjust: 100%;
+}
+
+body {
+  /* 保证主体区域也占满视口，内部由各自容器滚动 */
+  height: 100%;
+  overflow-y: hidden;
+  overflow-x: auto;
+}
+
+a,
+button,
+input {
+  outline: 0 none;
+  text-decoration: none;
+}
+
+img {
+  border: 0 none;
+  vertical-align: bottom;
+  -ms-interpolation-mode: bicubic;
+  max-width: 100%;
+}
+
+html {
+  input {
+    background-clip: text;
+  }
+}
+
+:global {
+
+  .ant-select {
+    &:hover {
+      .ant-select-selector {
+        border-color: var(--jd-color-text-400) !important;
+      }
+    }
+  }
+  .ant-btn-default,
+  .ant-upload {
+    &:hover {
+      border-color: var(--jd-color-text-400) !important;
+      color: var(--jd-color-text-400) !important;
+    }
+  }
+
+  .ant-modal .ant-modal-close-x {
+    font-size: 32px !important;
+  }
+
+  .ant-modal-root .ant-modal-mask {
+    z-index: 10000;
+  }
+
+  .ant-modal-root .ant-modal-wrap {
+    z-index: 10002;
+  }
+
+  .ant-message {
+    z-index: 10050;
+  }
+  // 注意修改 select dropdown 要超过 modal 层级目前 modal 的层级 为 10002
+  .ant-select-dropdown {
+    z-index: 10003 !important;
+  }
+
+  .ant-message-notice-content {
+    background-color: rgba(0,0,0, .85) !important;
+
+  }
+
+  .ant-message-success {
+    display: flex;
+    flex-direction: row-reverse;
+    color: #fff;
+    .anticon {
+      margin-right: 5px;
+    }
+  }
+
+  .markdown-body{
+    background-color: #fff !important;
+    color: #1c1d1f !important;
+  }
+}

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工作流仪表板</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://storage.360buyimg.com/dist-dev/joycoder/fe-page-cdn/tailwindcss.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://storage.360buyimg.com/dist-dev/joycoder/fe-page-cdn/lucide.js"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        border: "hsl(214.3 31.8% 91.4%)",
+                        input: "hsl(214.3 31.8% 91.4%)",
+                        ring: "hsl(222.2 84% 4.9%)",
+                        background: "hsl(0 0% 100%)",
+                        foreground: "hsl(222.2 84% 4.9%)",
+                        primary: {
+                            DEFAULT: "hsl(222.2 47.4% 11.2%)",
+                            foreground: "hsl(210 40% 98%)",
+                        },
+                        secondary: {
+                            DEFAULT: "hsl(210 40% 96%)",
+                            foreground: "hsl(222.2 84% 4.9%)",
+                        },
+                        muted: {
+                            DEFAULT: "hsl(210 40% 96%)",
+                            foreground: "hsl(215.4 16.3% 46.9%)",
+                        },
+                        accent: {
+                            DEFAULT: "hsl(210 40% 96%)",
+                            foreground: "hsl(222.2 84% 4.9%)",
+                        },
+                        card: {
+                            DEFAULT: "hsl(0 0% 100%)",
+                            foreground: "hsl(222.2 84% 4.9%)",
+                        },
+                        success: {
+                            DEFAULT: "hsl(142.1 76.2% 36.3%)",
+                            foreground: "hsl(355.7 100% 97.3%)",
+                        },
+                        warning: {
+                            DEFAULT: "hsl(32.1 94.6% 43.7%)",
+                            foreground: "hsl(210 40% 98%)",
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="container mx-auto px-4 py-6 max-w-7xl">
+        <!-- Header Section -->
+        <div class="mb-8">
+            <div class="flex items-center justify-between mb-6">
+                <h1 class="text-3xl font-bold text-foreground">工作流</h1>
+                <button class="inline-flex items-center justify-center rounded-md text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 transition-colors">
+                    <i data-lucide="plus" class="mr-2 h-4 w-4"></i>
+                    立即创建
+                </button>
+            </div>
+            <p class="text-muted-foreground">通过制作和管理工具链构建程序</p>
+        </div>
+
+        <!-- Statistics Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-8">
+            <!-- 近7天执行次数 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6">
+                <div class="flex flex-col space-y-2">
+                    <p class="text-sm text-muted-foreground">近7天执行次数</p>
+                    <div class="flex items-end space-x-2">
+                        <span class="text-2xl font-bold">86</span>
+                        <span class="text-sm text-success font-medium">同比 +3.56%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 近7天执行失败 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6">
+                <div class="flex flex-col space-y-2">
+                    <p class="text-sm text-muted-foreground">近7天执行失败</p>
+                    <div class="flex items-end space-x-2">
+                        <span class="text-2xl font-bold">37</span>
+                        <span class="text-sm text-success font-medium">同比 +5.44%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 近7天处理量 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6">
+                <div class="flex flex-col space-y-2">
+                    <p class="text-sm text-muted-foreground">近7天处理量</p>
+                    <div class="flex items-end space-x-2">
+                        <span class="text-2xl font-bold">45,234</span>
+                        <span class="text-sm text-success font-medium">同比 +1.81%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 近7天省时时间 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6">
+                <div class="flex flex-col space-y-2">
+                    <p class="text-sm text-muted-foreground">近7天省时时间</p>
+                    <div class="flex items-end space-x-2">
+                        <span class="text-2xl font-bold">68,946</span>
+                        <span class="text-sm text-red-500 font-medium">同比 -1.76%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 近7天平均执行时间 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm p-6">
+                <div class="flex flex-col space-y-2">
+                    <p class="text-sm text-muted-foreground">近7天平均执行时间</p>
+                    <div class="flex items-end space-x-2">
+                        <span class="text-2xl font-bold">68,946</span>
+                        <span class="text-sm text-red-500 font-medium">同比 -1.76%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="mb-6">
+            <div class="border-b border-border">
+                <nav class="flex space-x-8">
+                    <button class="border-b-2 border-primary text-primary py-2 px-1 text-sm font-medium">
+                        我的工作流
+                    </button>
+                    <button class="border-b-2 border-transparent text-muted-foreground hover:text-foreground py-2 px-1 text-sm font-medium">
+                        模板
+                    </button>
+                    <button class="border-b-2 border-transparent text-muted-foreground hover:text-foreground py-2 px-1 text-sm font-medium">
+                        执行记录
+                    </button>
+                    <button class="border-b-2 border-transparent text-muted-foreground hover:text-foreground py-2 px-1 text-sm font-medium">
+                        变量
+                    </button>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Filters and Search -->
+        <div class="flex items-center justify-between mb-6">
+            <div class="flex items-center space-x-4">
+                <span class="text-sm text-muted-foreground">共 58 条</span>
+                
+                <select class="flex h-10 rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+                    <option>全部状态</option>
+                    <option>运行中</option>
+                    <option>已停止</option>
+                    <option>错误</option>
+                </select>
+                
+                <select class="flex h-10 rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+                    <option>全部类别</option>
+                    <option>AI发品</option>
+                    <option>算法数据流加工</option>
+                    <option>JS文档问答助手</option>
+                    <option>商详MCP卡片接口</option>
+                </select>
+            </div>
+            
+            <div class="relative">
+                <i data-lucide="search" class="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground"></i>
+                <input 
+                    type="text" 
+                    placeholder="请输入工作流名称"
+                    class="flex h-10 w-80 rounded-md border border-input bg-background pl-10 pr-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                >
+            </div>
+        </div>
+
+        <!-- Workflow Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Workflow Card 1 - AI发品 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="zap" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">AI发品</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer" checked>
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 2 - 算法数据流加工 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="database" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">算法数据流加工</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer">
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 3 - AI发品 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="zap" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">AI发品</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer" checked>
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 4 - 算法数据流加工 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="database" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">算法数据流加工</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer">
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 5 - JS文档问答助手 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="file-text" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">JS文档问答助手</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer">
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 6 - JS文档问答助手 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="file-text" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">JS文档问答助手</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer" checked>
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 7 - 商详MCP卡片接口 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="credit-card" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">商详MCP卡片接口</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer" checked>
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 8 - 商详MCP卡片接口 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="credit-card" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">商详MCP卡片接口</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer" checked>
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Card 9 - 商详MCP卡片接口 -->
+            <div class="rounded-lg border bg-card text-card-foreground shadow-sm">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-success rounded-md flex items-center justify-center">
+                                <i data-lucide="credit-card" class="h-4 w-4 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold">商详MCP卡片接口</h3>
+                                <p class="text-sm text-muted-foreground">根据SKU ID查询商品类目信息</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" class="sr-only peer" checked>
+                                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+                            </label>
+                            <button class="text-muted-foreground hover:text-foreground">
+                                <i data-lucide="more-horizontal" class="h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between text-sm text-muted-foreground">
+                        <div class="flex items-center space-x-4">
+                            <span>网页搜索</span>
+                            <span>商品</span>
+                        </div>
+                        <span>最近编辑 08:20</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+            
+            // Add interactive functionality
+            initializeWorkflowDashboard();
+        });
+
+        function initializeWorkflowDashboard() {
+            // Handle tab switching
+            const tabs = document.querySelectorAll('nav button');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remove active class from all tabs
+                    tabs.forEach(t => {
+                        t.classList.remove('border-primary', 'text-primary');
+                        t.classList.add('border-transparent', 'text-muted-foreground');
+                    });
+                    
+                    // Add active class to clicked tab
+                    this.classList.remove('border-transparent', 'text-muted-foreground');
+                    this.classList.add('border-primary', 'text-primary');
+                });
+            });
+
+            // Handle toggle switches
+            const toggles = document.querySelectorAll('input[type="checkbox"]');
+            toggles.forEach(toggle => {
+                toggle.addEventListener('change', function() {
+                    const card = this.closest('.rounded-lg');
+                    if (this.checked) {
+                        card.classList.remove('opacity-50');
+                        showNotification('工作流已启用', 'success');
+                    } else {
+                        card.classList.add('opacity-50');
+                        showNotification('工作流已停用', 'warning');
+                    }
+                });
+            });
+
+            // Handle search functionality
+            const searchInput = document.querySelector('input[placeholder="请输入工作流名称"]');
+            searchInput.addEventListener('input', function(e) {
+                const searchTerm = e.target.value.toLowerCase();
+                const cards = document.querySelectorAll('.grid > .rounded-lg');
+                
+                cards.forEach(card => {
+                    const title = card.querySelector('h3').textContent.toLowerCase();
+                    const description = card.querySelector('.text-muted-foreground').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+
+            // Handle filter dropdowns
+            const filters = document.querySelectorAll('select');
+            filters.forEach(filter => {
+                filter.addEventListener('change', function() {
+                    showNotification('筛选条件已更新', 'info');
+                });
+            });
+
+            // Handle create button
+            const createButton = document.querySelector('button[class*="bg-primary"]');
+            createButton.addEventListener('click', function() {
+                showNotification('创建新工作流功能开发中...', 'info');
+            });
+        }
+
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 p-4 rounded-md shadow-lg z-50 transition-all duration-300 ${
+                type === 'success' ? 'bg-success text-success-foreground' :
+                type === 'warning' ? 'bg-warning text-warning-foreground' :
+                type === 'error' ? 'bg-destructive text-destructive-foreground' :
+                'bg-primary text-primary-foreground'
+            }`;
+            
+            notification.innerHTML = `
+                <div class="flex items-center gap-2">
+                    <i data-lucide="${
+                        type === 'success' ? 'check-circle' :
+                        type === 'warning' ? 'alert-triangle' :
+                        type === 'error' ? 'x-circle' :
+                        'info'
+                    }" class="h-4 w-4"></i>
+                    <span>${message}</span>
+                </div>
+            `;
+            
+            document.body.appendChild(notification);
+            lucide.createIcons();
+            
+            // Auto remove after 3 seconds
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                notification.style.transform = 'translateX(100%)';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

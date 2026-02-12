@@ -1,0 +1,83 @@
+.modelContent {
+  .header {
+    padding: 0 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &Left {
+      h1 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: bold;
+        color: #000;
+      }
+
+      p {
+        margin: 8px 0 0 0;
+        font-size: 14px;
+        color: #666;
+      }
+    }
+
+  }
+
+  .operate {
+    display: flex;
+    gap: 12px;
+
+    :global {}
+  }
+
+  .modelInfo {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+
+    img {
+      width: 42px;
+      height: 42px;
+    }
+
+    .ellipsis {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-wrap: auto;
+
+      .tit {
+        width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-all;
+        font-size: 14px;
+        color: #262626;
+      }
+
+      .desc {
+        width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-all;
+        font-size: 12px;
+        color: #8c8c8c;
+      }
+    }
+  }
+
+  :global {
+
+    .jd-table-small .jd-table-footer,
+    .jd-table-small .jd-table-tbody>tr>td,
+    .jd-table-small .jd-table-thead>tr>th,
+    .jd-table-small .jd-table-title,
+    .jd-table-small tfoot>tr>td,
+    .jd-table-small tfoot>tr>th {
+      vertical-align: middle;
+    }
+  }
+}

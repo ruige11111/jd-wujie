@@ -1,0 +1,135 @@
+.ability {
+  padding: 40px 20px 0px;
+
+  .data-table-container {
+    padding: 24px 0;
+
+    .table-header {
+      margin-bottom: 16px;
+      text-align: right;
+    }
+
+    :global {
+      .ant-table-cell {
+        position: relative;
+
+        .text-overflow {
+          position: absolute;
+          left: 0px;
+          top: 0px;
+          right: 0px;
+          left: 0px;
+          bottom: 0px;
+          line-height: 48px;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+          padding-left: 10px;
+        }
+      }
+    }
+
+    :global {
+      .clientConfig {
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        right: 0px;
+        bottom: 0px;
+        display: flex;
+        align-items: center;
+        padding-left: 8px;
+
+        .text {
+          text-overflow: ellipsis;
+          overflow: hidden;
+          white-space: nowrap;
+        }
+      }
+    }
+
+    .operate {
+      display: flex;
+      gap: 12px;
+
+      :global {
+        .ant-btn {
+          padding: 0 5px;
+        }
+      }
+    }
+
+    .modelInfo {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+
+      img {
+        width: 42px;
+        height: 42px;
+      }
+
+      .ellipsis {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        text-wrap: auto;
+
+        .tit {
+          width: 100%;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          word-break: break-all;
+          font-size: 14px;
+          color: #262626;
+        }
+
+        .desc {
+          width: 100%;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          word-break: break-all;
+          font-size: 12px;
+          color: #8c8c8c;
+        }
+      }
+    }
+  }
+
+  &-search {
+    display: flex;
+    gap: 20px;
+
+    &-form {
+      flex: 1 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: max-content;
+      grid-auto-rows: max-content;
+      grid-column-gap: 14px;
+    }
+
+    &-btns {
+      width: 140px;
+      flex: 0 0 auto;
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+
+  :global {
+
+    .jd-table-small .jd-table-footer,
+    .jd-table-small .jd-table-tbody>tr>td,
+    .jd-table-small .jd-table-thead>tr>th,
+    .jd-table-small .jd-table-title,
+    .jd-table-small tfoot>tr>td,
+    .jd-table-small tfoot>tr>th {
+      vertical-align: middle;
+    }
+  }
+}

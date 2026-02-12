@@ -1,0 +1,177 @@
+.registerContainer {
+  // flex: 1;
+  padding: 0;
+  background: #fff;
+
+  :global {
+    :where(.css-dev-only-do-not-override-1v28nim).ant-drawer .ant-drawer-header {
+      padding: 0;
+    }
+
+    :where(.css-dev-only-do-not-override-1v28nim).ant-radio-button-wrapper-checked:not(
+        .ant-radio-button-wrapper-disabled
+      ) {
+      color: #181c1e;
+      border-color: #181c1e;
+      border-width: 2px;
+      line-height: 27px;
+    }
+
+    :where(.css-dev-only-do-not-override-1v28nim).ant-radio-button-wrapper:hover {
+      color: #181c1e;
+    }
+
+    :where(.css-dev-only-do-not-override-1v28nim).ant-radio-button-wrapper-checked:not(
+        .ant-radio-button-wrapper-disabled
+      )::before {
+      background-color: #181c1e;
+    }
+
+    :where(.css-dev-only-do-not-override-1v28nim).ant-collapse
+      > .ant-collapse-item
+      > .ant-collapse-header {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+
+    :where(.css-dev-only-do-not-override-1v28nim).ant-upload-wrapper.ant-upload-picture-card-wrapper
+      .ant-upload.ant-upload-select,
+    :where(
+        .css-dev-only-do-not-override-1v28nim
+      ).ant-upload-wrapper.ant-upload-picture-circle-wrapper
+      .ant-upload.ant-upload-select {
+      width: 118px;
+      height: 118px;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+  }
+
+  .registerHeader {
+    margin: -12px 0 -5px;
+    text-align: center;
+
+    .title {
+      color: #000000;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 22px;
+      // line-height: 44px;
+    }
+
+    .subTitle {
+      // padding-bottom: 18px;
+      color: #616161;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+
+  .centerBorder {
+    padding: 0 20px;
+    border: 1px solid #eeeeec;
+    border-radius: 8px;
+    overflow-x: hidden;
+
+    .formItemFlexBox,
+    .backupFlexBox {
+      display: flex;
+      gap: 12px;
+
+      .item {
+        flex: 1;
+      }
+    }
+
+    .backupFlexBox {
+      height: 94px;
+      padding: 12px 12px 0;
+      margin-bottom: 12px;
+      background: #f8f8f7;
+      border-radius: 16px;
+      border: 1px solid #e1e1e1;
+
+      :global {
+        .anticon-delete {
+          font-size: 16px;
+          margin-top: 8px;
+        }
+      }
+    }
+
+    .formItemFlexBox {
+      .tagView {
+        margin-top: 10px;
+        border-radius: 8px;
+        width: 100%;
+        padding: 10px 15px;
+        border: 1px solid #ededec;
+        background-color: #fff;
+        display: flex;
+        flex-direction: column;
+
+        .tag {
+          margin-bottom: 10px;
+        }
+      }
+    }
+
+    .avatarUploader {
+      width: 151px;
+      height: 142px;
+      border-radius: 8px;
+    }
+
+    .thirdLevelTitle {
+      margin-bottom: 16px;
+      color: #5d5d5f;
+      font-weight: 400;
+      font-size: 13px;
+    }
+
+    .btnBox {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 12px;
+
+      .addUrlBtn {
+        // width: 143px;
+        height: 31px;
+        padding: 0 12px;
+        cursor: pointer;
+        line-height: 31px;
+        border-radius: 8px;
+        color: #2463eb;
+        background: #2463eb1c;
+
+        &:hover {
+          opacity: 0.7;
+        }
+      }
+    }
+
+    .formItemView {
+      margin-top: 10px;
+      border-radius: 8px;
+      width: 100%;
+      padding: 10px 15px;
+      border: 1px solid #ededec;
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .formRow {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+  }
+
+  .registerFooter {
+    display: flex;
+    gap: 20px;
+  }
+}

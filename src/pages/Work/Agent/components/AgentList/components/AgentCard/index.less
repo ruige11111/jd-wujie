@@ -1,0 +1,236 @@
+.item-tags {
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: rgba(170, 170, 170, 0.18);
+  color: #515357;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.popover-title {
+  padding: 16px 20px 0 20px;
+}
+
+.popover-protocol {
+  max-width: 246px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 20px 16px 20px;
+}
+
+.item-content-protocol {
+  width: 186px;
+  height: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+
+  .protocol-tag {
+    width: auto;
+    height: 20px;
+    padding: 0 4px;
+    display: inline-block;
+    border-radius: 4px;
+    background: #eaf1fe;
+    color: #3768fa;
+    font-size: 12px;
+    font-family: PingFang-SC;
+    font-weight: 400;
+    line-height: 18px;
+  }
+}
+
+.item {
+  height: 301px;
+  border: 1px solid #dcdde0 !important;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+  // box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &:hover {
+    border-color: #dcdde0 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    border-color: #e6f7ff;
+
+    .item-footer-hover {
+      display: flex !important;
+    }
+
+    .item-footer {
+      display: none !important;
+    }
+  }
+
+  .item-header {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-image: url('../../../../../../../assets/work-agent/agent-card-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+
+    .item-header-logo {
+      width: 80px;
+      height: 80px;
+      border-radius: 80px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin: 20px auto -32px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+
+  .item-content {
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #ffffff;
+    position: relative;
+
+    .item-content-name {
+      height: 24px;
+      text-overflow: ellipsis;
+      font-weight: 600;
+      font-size: 16px;
+      font-family: PingFang-SC;
+      font-weight: 600;
+      line-height: 24px;
+      color: #1c1d1f;
+    }
+
+    .item-content-info {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .item-desc {
+      font-size: 13px;
+      line-height: 1.5;
+      color: rgba(140, 141, 145, 1);
+      display: flex;
+      align-items: flex-start;
+      font-size: 12px;
+      font-family: PingFang-SC;
+      font-weight: 400;
+      line-height: 18px;
+      letter-spacing: 0px;
+
+      .item-desc-content {
+        height: 36px;
+        color: #8c8d91;
+        font-size: 12px;
+        font-family: PingFang-SC;
+        font-weight: 400;
+        line-height: 18px;
+        width: 100%;
+        height: 36px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-all;
+        white-space: pre-line;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .item-line {
+    margin: 0 20px;
+    height: 1px;
+    background: #e6e7eb;
+  }
+
+  .item-footer {
+    padding: 16px 20px;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: rgba(140, 141, 145, 1);
+    display: flex;
+    font-size: 12px;
+    font-family: PingFang-SC;
+    font-weight: 400;
+
+    .item-footer-time {
+      color: #8c8d91;
+      font-size: 12px;
+      font-family: PingFang-SC;
+      font-weight: 400;
+      line-height: 18px;
+    }
+
+    .item-footer-visits {
+      display: flex;
+      align-items: center;
+      font-weight: 500;
+
+      img {
+        width: 14px;
+        height: 14px;
+        display: block;
+        margin-right: 4px;
+      }
+    }
+  }
+
+  .item-footer-hover {
+    display: none;
+    width: 100%;
+    height: 48px;
+    justify-content: space-around;
+    align-items: center;
+    font-family: PingFang-SC;
+    cursor: pointer;
+    color: rgba(28, 29, 31, 1);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+
+    .apply,
+    .viewDetails {
+      width: 49.2%;
+      text-align: center;
+      &:hover {
+        color: #515357;
+      }
+    }
+
+    .divider {
+      width: 1px;
+      height: 16px;
+      background: #e0e0e0;
+    }
+  }
+}

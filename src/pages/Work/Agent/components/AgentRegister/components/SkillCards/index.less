@@ -1,0 +1,164 @@
+.skillCardsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  border-radius: 4px;
+  background: #F7F8FA;
+
+  :global {
+    .jd-collapse-item {
+      width: 100%;
+    }
+  }
+
+  .inputOutputPart {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    // gap: 16px;
+    box-sizing: border-box;
+    border: 1px solid #E6E7EB;
+    border-radius: 4px;
+    width: 100%;
+
+    :global {
+      .jd-row {
+        width: 100%;
+      }
+    }
+
+    .formItemVertical {
+      :global {
+        .jd-row {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+    }
+  }
+
+  .inputOutputTipsItem {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .inputOutputTipsItemTitle {
+    color: #1C1D1F;
+    font-size: 14px;
+    font-family: PingFang-SC;
+    font-weight: 600;
+    line-height: 22px;
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 24px);
+  }
+
+  .inputOutputTipsItemCol {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 4px;
+
+    :global {
+      .jd-form-item {
+        width: 100%;
+      }
+    }
+  }
+
+  .inputOutputAddBtn {
+    width: 148px;
+    height: 32px;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    box-sizing: border-box;
+    border: 1px solid #DCDDE0;
+    border-radius: 4px;
+    opacity: 1;
+
+    color: #1C1D1F;
+    font-size: 14px;
+    font-family: PingFang-SC;
+    font-weight: 400;
+    line-height: 22px;
+    background: none;
+    &:hover {
+      background: #e0e0e0;
+    }
+  }
+
+  .inputOutputItemTextArea {
+    padding: 5px 12px;
+    border: 1px solid #DCDDE0;
+    border-radius: 4px;
+    background: #FFFFFF;
+    font-size: 14px;
+    font-family: PingFang-SC;
+    font-weight: 400;
+    line-height: 22px;
+  }
+
+  .formCol1 {
+    :global {
+      .jd-col {
+        padding-left: 4px !important;
+      }
+    }
+  }
+
+  .changeItemGroup {
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .cardsFlexBox {
+    display: flex;
+    gap: 12px;
+    // height: 94px;
+
+    .item {
+      flex: 1;
+      margin-bottom: 0;
+    }
+  }
+
+  .tagView {
+    line-height: 32px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0px 20px;
+
+  }
+
+  .tag {
+    height: 18px;
+    color: #515357;
+    font-size: 12px;
+    font-family: PingFang-SC;
+    font-weight: 400;
+    line-height: 18px;
+  }
+}

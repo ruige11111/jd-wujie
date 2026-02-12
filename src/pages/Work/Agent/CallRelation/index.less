@@ -1,0 +1,49 @@
+.callRelation {
+  height: 100%;
+  display: flex;
+  background-color: #fff;
+  flex-direction: column;
+
+  :global {
+    :where(.css-dev-only-do-not-override-1v28nim).ant-table-wrapper
+      .ant-table.ant-table-middle
+      .ant-table-cell {
+      vertical-align: middle;
+    }
+  }
+
+  &Wrapper {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    .title {
+      font-size: 14px;
+      vertical-align: middle;
+      :global {
+        .ant-tag {
+          margin-left: 10px;
+        }
+      }
+    }
+    :global {
+      .ant-form {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-column-gap: 30px;
+        grid-row-gap: 20px;
+      }
+    }
+  }
+
+  .header {
+    padding: 16px 24px 0;
+
+    .title {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+  }
+}

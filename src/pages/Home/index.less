@@ -1,0 +1,66 @@
+.mcp-wrapper {
+  min-height: 100%;
+  background-color: #fff;
+  flex: 1;
+  display: flex;
+  padding-bottom: 20px;
+  flex-direction: column;
+  padding: 40px 64px 40px;
+  position: relative;
+  &-bac {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 480px;
+    background-position: top;
+    background-size: auto 100%;
+    // background-image: url('../../assets/bac.png');
+    // background-repeat: no-repeat;
+    // background: linear-gradient(to bottom, #eaf1ff, #eaf1ff, #fff, #fff);
+  }
+
+  .headerWrapper {
+    position: relative;
+    flex: 0 0 auto;
+    margin-bottom: 20px;
+    .register-wrapper {
+      position: absolute;
+      right: 0px;
+      top: 115px;
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &-header {
+    width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    .mcp-title {
+      font-size: 37px;
+      // color: rgb(61, 118, 246);
+      color: #333;
+      margin-bottom: 16px;
+      .mcp-server {
+        font-size: 38px;
+        // font-weight: 600;
+        // background-image: linear-gradient(to right, rgb(112, 79, 238), rgb(211,104,143));
+
+        // background-clip: text;
+        // color: transparent;
+        color: #333;
+        > span {
+          font-weight: bold;
+        }
+      }
+    }
+  }
+  .content-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    gap: 32px;
+  }
+}

@@ -1,0 +1,13 @@
+build
+dist
+node_modules
+.husky
+.git
+.cache
+coverage
+*.log
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+public/*.html
+

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 工具平台 - 智能工作流管理</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://storage.360buyimg.com/dist-dev/joycoder/fe-page-cdn/tailwindcss.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://storage.360buyimg.com/dist-dev/joycoder/fe-page-cdn/lucide.js"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1890ff',
+                        success: '#52c41a',
+                        warning: '#faad14',
+                        error: '#ff4d4f',
+                        gray: {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e8e8e8',
+                            300: '#d9d9d9',
+                            400: '#bfbfbf',
+                            500: '#8c8c8c',
+                            600: '#595959',
+                            700: '#434343',
+                            800: '#262626',
+                            900: '#1f1f1f'
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out',
+                        'bounce-in': 'bounceIn 0.6s ease-out'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        },
+                        bounceIn: {
+                            '0%': { transform: 'scale(0.3)', opacity: '0' },
+                            '50%': { transform: 'scale(1.05)' },
+                            '70%': { transform: 'scale(0.9)' },
+                            '100%': { transform: 'scale(1)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .tool-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            border-color: #1890ff;
+        }
+        
+        .category-tag {
+            background: #f0f2f5;
+            color: #595959;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-right: 8px;
+        }
+        
+        .hot-tag {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 10px;
+            font-weight: bold;
+        }
+        
+        .user-count {
+            color: #8c8c8c;
+            font-size: 14px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #262626;
+            margin-bottom: 16px;
+        }
+        
+        .quick-action-btn {
+            background: white;
+            border: 2px dashed #d9d9d9;
+            border-radius: 8px;
+            padding: 24px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .quick-action-btn:hover {
+            border-color: #1890ff;
+            background: #f6f8ff;
+        }
+        
+        .stat-card {
+            background: white;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        
+        .news-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 16px;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            cursor: pointer;
+        }
+        
+        .news-item:hover {
+            background: #f5f5f5;
+        }
+        
+        .avatar-group {
+            display: flex;
+            margin-left: -8px;
+        }
+        
+        .avatar-group img {
+            margin-left: -8px;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="min-h-screen">
+        <!-- Header -->
+        <header class="bg-white border-b border-gray-200 px-6 py-4">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-xl font-semibold text-gray-900">快速开始</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="avatar-group">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=32&h=32&fit=crop&crop=face" alt="用户1" class="w-8 h-8 rounded-full">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=32&h=32&fit=crop&crop=face" alt="用户2" class="w-8 h-8 rounded-full">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=32&h=32&fit=crop&crop=face" alt="用户3" class="w-8 h-8 rounded-full">
+                        </div>
+                        <div class="text-right">
+                            <div class="text-sm font-medium">AI产品部</div>
+                            <div class="text-xs text-gray-500">已使用 1232天</div>
+                        </div>
+                    </div>
+                    <button class="text-gray-400 hover:text-gray-600">
+                        <span class="text-sm">管理团队 ></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div class="max-w-7xl mx-auto px-6 py-8">
+            <div class="grid grid-cols-12 gap-6">
+                <!-- Left Column -->
+                <div class="col-span-8">
+                    <!-- Quick Actions -->
+                    <div class="grid grid-cols-3 gap-4 mb-8">
+                        <div class="quick-action-btn card-hover" onclick="createWorkflow()">
+                            <div class="w-12 h-12 mx-auto mb-3 bg-blue-100 rounded-full flex items-center justify-center">
+                                <i data-lucide="plus" class="w-6 h-6 text-blue-600"></i>
+                            </div>
+                            <h3 class="font-medium text-gray-900 mb-1">创建工作流</h3>
+                            <p class="text-sm text-gray-500">通过画布自定义工作流</p>
+                        </div>
+                        
+                        <div class="quick-action-btn card-hover" onclick="createChat()">
+                            <div class="w-12 h-12 mx-auto mb-3 bg-green-100 rounded-full flex items-center justify-center">
+                                <i data-lucide="message-circle" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h3 class="font-medium text-gray-900 mb-1">创建对话应用</h3>
+                            <p class="text-sm text-gray-500">通过可视化操作创建智能体</p>
+                        </div>
+                        
+                        <div class="quick-action-btn card-hover" onclick="multiModal()">
+                            <div class="w-12 h-12 mx-auto mb-3 bg-purple-100 rounded-full flex items-center justify-center">
+                                <i data-lucide="layers" class="w-6 h-6 text-purple-600"></i>
+                            </div>
+                            <h3 class="font-medium text-gray-900 mb-1">多模态开发</h3>
+                            <p class="text-sm text-gray-500">模块化设置AI应用程序</p>
+                        </div>
+                    </div>
+
+                    <!-- Category Navigation -->
+                    <div class="flex items-center space-x-6 mb-6 bg-white rounded-lg p-4">
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors">
+                            <i data-lucide="zap" class="w-4 h-4"></i>
+                            <span>Prompt</span>
+                        </button>
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">
+                            <i data-lucide="cpu" class="w-4 h-4"></i>
+                            <span>MCP</span>
+                        </button>
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">
+                            <i data-lucide="book-open" class="w-4 h-4"></i>
+                            <span>知识库</span>
+                        </button>
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">
+                            <i data-lucide="puzzle" class="w-4 h-4"></i>
+                            <span>模型</span>
+                        </button>
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">
+                            <i data-lucide="bookmark" class="w-4 h-4"></i>
+                            <span>记忆</span>
+                        </button>
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">
+                            <i data-lucide="database" class="w-4 h-4"></i>
+                            <span>智能体仓库</span>
+                        </button>
+                        <button class="flex items-center space-x-2 px-4 py-2 rounded-lg text-gray-600 hover:bg-gray-100 transition-colors">
+                            <i data-lucide="share-2" class="w-4 h-4"></i>
+                            <span>前端交互</span>
+                        </button>
+                    </div>
+
+                    <!-- Best Practices Section -->
+                    <div class="mb-8">
+                        <div class="flex items-center justify-between mb-4">
+                            <h2 class="section-title flex items-center">
+                                最佳实践
+                                <span class="ml-2 w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-sm font-bold">2</span>
+                            </h2>
+                        </div>
+                        
+                        <div class="flex space-x-4 mb-6">
+                            <button class="px-4 py-2 bg-blue-100 text-blue-600 rounded-lg text-sm font-medium">工作流</button>
+                            <button class="px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg text-sm">对话助手</button>
+                            <button class="px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg text-sm">多模态</button>
+                            <button class="px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg text-sm">Prompt</button>
+                            <button class="px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg text-sm">MCP</button>
+                            <button class="px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg text-sm">知识库</button>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-4">
+                            <!-- Tool Card 1 -->
+                            <div class="tool-card animate-slide-up">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">国外巡检助手</h3>
+                                        <p class="text-sm text-gray-500 mb-2">实时监控国外服务器、文章、价格的问题并智能提醒优化</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">商家</span>
+                                        <span class="category-tag">图像处理</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">活了一百</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">1733</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tool Card 2 -->
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.1s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">商品调研</h3>
+                                        <p class="text-sm text-gray-500 mb-2">批量搜索设置对比商品信息价格信息</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">商家</span>
+                                        <span class="category-tag">效率工具</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">小火阳</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">3293</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tool Card 3 -->
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.2s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">货品上架助手</h3>
+                                        <p class="text-sm text-gray-500 mb-2">智能批量上架货品，所有商品一键生成</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">商家</span>
+                                        <span class="category-tag">商品</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">东爱您</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">7820</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tool Card 4 -->
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.3s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">翻译助手</h3>
+                                        <p class="text-sm text-gray-500 mb-2">将中文翻译成多种语言</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">效率工具</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">地球家族</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">3445</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tool Card 5 -->
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.4s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">卖点生成智能体</h3>
+                                        <p class="text-sm text-gray-500 mb-2">帮助商家生成主卖点内容</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">商家</span>
+                                        <span class="category-tag">商品</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">我是我的光</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">7123</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tool Card 6 -->
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.5s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">旅行规划助手</h3>
+                                        <p class="text-sm text-gray-500 mb-2">自主规划你想要的旅行程序，包含机票预订和玩乐线路</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">其他</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">Jiaxin xxx</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">1621</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- More Tool Cards -->
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.6s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">采销知识大全</h3>
+                                        <p class="text-sm text-gray-500 mb-2">包含了所有采销相关知识，并给出关键知识</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">效率工具</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">怡宝</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">1494</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.7s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">商品素材优化助手</h3>
+                                        <p class="text-sm text-gray-500 mb-2">为你提升商品素材质量提升商品竞争力</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">商品</span>
+                                        <span class="category-tag">商家</span>
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">图像处理</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b5bc?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">aidi大变身</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">6212</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tool-card animate-slide-up" style="animation-delay: 0.8s">
+                                <div class="flex items-start mb-3">
+                                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=48&h=48&fit=crop" alt="工具图标" class="w-12 h-12 rounded-lg mr-3">
+                                    <div class="flex-1">
+                                        <h3 class="font-medium text-gray-900 mb-1">商品标题生成器</h3>
+                                        <p class="text-sm text-gray-500 mb-2">基于商品点评引导买家关键词生成标题让商品有更多生成</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <div class="flex space-x-1">
+                                        <span class="category-tag">商品</span>
+                                        <span class="category-tag">商家</span>
+                                        <span class="category-tag">实例</span>
+                                        <span class="category-tag">文字处理</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between mt-3">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=20&h=20&fit=crop&crop=face" alt="用户" class="w-5 h-5 rounded-full">
+                                        <span class="text-sm text-gray-600">林来百略</span>
+                                    </div>
+                                    <div class="flex items-center space-x-1 text-gray-400">
+                                        <i data-lucide="users" class="w-4 h-4"></i>
+                                        <span class="user-count">4501</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="col-span-4">
+                    <!-- Stats Section -->
+                    <div class="bg-white rounded-lg p-6 mb-6">
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="stat-card">
+                                <div class="text-lg font-semibold text-gray-900 mb-1">18</div>
+                                <div class="text-sm text-gray-500">工作流</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="text-lg font-semibold text-gray-900 mb-1">3</div>
+                                <div class="text-sm text-gray-500">对话助手数量</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="text-lg font-semibold text-gray-900 mb-1">10</div>
+                                <div class="text-sm text-gray-500">模型使用</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Help Documents -->
+                    <div class="bg-white rounded-lg p-6 mb-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="section-title">帮助文档</h3>
+                            <button class="text-sm text-gray-400 hover:text-gray-600">全部 ></button>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="news-item">
+                                <div class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900">指南 Oxygen MCP Plaza - 快速使用指南</div>
+                                </div>
+                            </div>
+                            <div class="news-item">
+                                <div class="w-2 h-2 bg-blue-500 rounded-full mr-3 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900">指南 Oxygen知识库平台使用教程</div>
+                                </div>
+                            </div>
+                            <div class="news-item">
+                                <div class="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900">实战 AI编辑专员：AI编辑、商品信息优化检测</div>
+                                </div>
+                            </div>
+                            <div class="news-item">
+                                <div class="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900">实战 新品合规制制件详细介绍常见问题</div>
+                                </div>
+                            </div>
+                            <div class="news-item">
+                                <div class="w-2 h-2 bg-green-500 rounded-full mr-3 flex-shrink-0"></div>
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900">实战 京东AI助手新年特利</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI News -->
+                    <div class="bg-white rounded-lg p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="section-title">AI资讯</h3>
+                            <button class="text-sm text-gray-400 hover:text-gray-600">全部 ></button>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=48&h=48&fit=crop" alt="新闻图片" class="w-12 h-12 rounded-lg flex-shrink-0">
+                                <div class="flex-1">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="hot-tag">Hot</span>
+                                        <span class="text-sm text-gray-900 font-medium">Adobe 官宣合作 OpenAI</span>
+                                    </div>
+                                    <div class="text-sm text-gray-500">ChatGPT 内置 Photoshop 功能</div>
+                                    <div class="text-xs text-gray-400 mt-1">10-28</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=48&h=48&fit=crop" alt="新闻图片" class="w-12 h-12 rounded-lg flex-shrink-0">
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900 font-medium mb-1">GitHub 发布 Agent HQ！统一管理所有 AI 编程助手</div>
+                                    <div class="text-xs text-gray-400">10-28</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=48&h=48&fit=crop" alt="新闻图片" class="w-12 h-12 rounded-lg flex-shrink-0">
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900 font-medium mb-1">360 发布全链智能体平台！解锁B2C AI 规模化应用</div>
+                                    <div class="text-xs text-gray-400">10-28</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=48&h=48&fit=crop" alt="新闻图片" class="w-12 h-12 rounded-lg flex-shrink-0">
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900 font-medium mb-1">双十一规则复杂消费者？AI助手自动领券抢解题</div>
+                                    <div class="text-xs text-gray-400">10-27</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=48&h=48&fit=crop" alt="新闻图片" class="w-12 h-12 rounded-lg flex-shrink-0">
+                                <div class="flex-1">
+                                    <div class="text-sm text-gray-900 font-medium mb-1">Google Gemini 重磅更新！输入主题一键生成成对片</div>
+                                    <div class="text-xs text-gray-400">10-23</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        document.addEventListener('DOMContentLoaded', function() {
+            lucide.createIcons();
+            
+            // Add animation delays to cards
+            const cards = document.querySelectorAll('.tool-card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+
+        // Quick action functions
+        function createWorkflow() {
+            alert('创建工作流功能');
+        }
+
+        function createChat() {
+            alert('创建对话应用功能');
+        }
+
+        function multiModal() {
+            alert('多模态开发功能');
+        }
+
+        // Add hover effects
+        document.querySelectorAll('.tool-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-4px)';
+                this.style.boxShadow = '0 8px 25px rgba(0,0,0,0.15)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+            });
+        });
+
+        // Category button interactions
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all category buttons
+                if (this.parentElement && this.parentElement.classList.contains('flex')) {
+                    this.parentElement.querySelectorAll('button').forEach(btn => {
+                        btn.classList.remove('bg-gray-100', 'text-gray-700');
+                        btn.classList.add('text-gray-600');
+                    });
+                    
+                    // Add active class to clicked button
+                    this.classList.add('bg-gray-100', 'text-gray-700');
+                    this.classList.remove('text-gray-600');
+                }
+            });
+        });
+
+        // Smooth scrolling for better UX
+        document.documentElement.style.scrollBehavior = 'smooth';
+    </script>
+</body>
+</html>

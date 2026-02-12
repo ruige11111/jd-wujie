@@ -1,0 +1,67 @@
+.create {
+  margin: 0 auto;
+  position: relative;
+}
+
+.rulesTitle {
+  text-align: right;
+  font-size: 14px;
+  color: #4096ff;
+  cursor: pointer;
+  :global {
+    .anticon {
+      margin-right: 6px;
+    }
+  }
+}
+
+.subItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  :global {
+    .anticon {
+      margin-right: 6px;
+    }
+  }
+  > span {
+    font-size: 14px;
+    color: #4096ff;
+    cursor: pointer;
+  }
+  > h3 {
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+  }
+}
+
+.factorList {
+  padding: 20px 20px 0px;
+  border-radius: 6px;
+  background-color: rgb(239, 246, 255);
+  border: 1px solid rgb(219, 234, 254);
+  :global {
+    .jd-space-item{
+      &:nth-child(3n) {
+        flex: 1;
+      }
+      .jd-form-item-label > label {
+        color: #1d4ed8;
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+.timeWrap {
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  :global {
+    .jd-form-item {
+      flex: 1;
+    }
+  }
+}

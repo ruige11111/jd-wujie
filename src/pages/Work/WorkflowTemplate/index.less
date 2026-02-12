@@ -1,0 +1,64 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+
+  .title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+  }
+
+  .headerRight {
+    display: flex;
+    align-items: center;
+
+    .createButton {
+      background: #303030;
+      border-color: #303030;
+
+      &:hover {
+        background: #404040;
+        border-color: #404040;
+      }
+    }
+  }
+}
+
+.tableContainer {
+  flex: 1;
+  overflow: auto;
+
+  :global {
+    .ant-table {
+      .ant-table-thead > tr > th {
+        background: #fafafa;
+        font-weight: 600;
+        color: #333;
+      }
+
+      .ant-table-tbody > tr > td {
+        border-bottom: 1px solid #f0f0f0;
+      }
+
+      .ant-table-tbody > tr:hover > td {
+        background: #fafafa;
+      }
+    }
+
+    .ant-pagination {
+      margin-top: 16px;
+      text-align: right;
+    }
+  }
+}

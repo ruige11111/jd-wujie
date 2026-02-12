@@ -1,0 +1,171 @@
+.agent {
+  padding-top: 0;
+
+  :global {
+    .jd-table-content {
+      .jd-table-thead {
+        .jd-table-cell {
+          padding: 9px 12px;
+          height: 36px;
+          color: rgb(38, 38, 38);
+          font-size: 12px;
+          font-weight: 600;
+          box-sizing: border-box;
+        }
+      }
+    }
+    .jd-table-tbody>tr>td {
+      padding-right: 0px;
+    }
+  }
+
+  .search {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .appId {
+    display: flex;
+    gap: 4px;
+
+    &Con {
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      word-break: break-all;
+      word-wrap: break-word;
+    }
+  }
+
+  .header {
+    padding: 16px 24px 0;
+
+    .title {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    // .tabsContainer {
+    //   border-bottom: 1px solid #f0f0f0;
+
+    //   .tabsWrapper {
+    //     display: flex;
+    //   }
+
+    //   .tabItem {
+    //     padding: 8px 16px;
+    //     cursor: pointer;
+    //     position: relative;
+    //     font-size: 14px;
+    //     color: rgba(0, 0, 0, 0.65);
+
+    //     &.activeTab {
+    //       color: #1677ff;
+    //       font-weight: 500;
+
+    //       &::after {
+    //         content: '';
+    //         position: absolute;
+    //         bottom: 0;
+    //         left: 0;
+    //         right: 0;
+    //         height: 2px;
+    //         background-color: #1677ff;
+    //       }
+    //     }
+
+    //     &:hover {
+    //       color: #1677ff;
+    //     }
+    //   }
+    // }
+  }
+
+  // 保留空状态容器样式，以便在没有数据时显示
+  .emptyContainer {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+
+    .emptyContent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .emptyImage {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, #a0c4ff 0%, #bdb2ff 100%);
+      border-radius: 8px;
+      position: relative;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: 20%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60%;
+        height: 40%;
+        background-color: rgba(255, 255, 255, 0.7);
+        border-radius: 4px;
+      }
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 10px;
+        height: 10px;
+        background-color: #fff;
+        border-radius: 50%;
+        box-shadow:
+          -15px 15px 0 -2px #fff,
+          15px -15px 0 -2px rgba(255, 255, 255, 0.5);
+      }
+    }
+
+    .newAppButton {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      background-color: #1677ff;
+      border: none;
+      box-shadow: 0 2px 0 rgba(5, 145, 255, 0.1);
+
+      &:hover {
+        background-color: #4096ff;
+      }
+
+      &:active {
+        background-color: #0958d9;
+      }
+
+      span {
+        margin-right: 4px;
+        font-size: 14px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+.tableActionsCell{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  button{
+    font-size: 14px;
+  }
+}

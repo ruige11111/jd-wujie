@@ -1,0 +1,696 @@
+{
+  "n8n-nodes-base.actionNetwork": "file:/icons/n8n-nodes-base/dist/nodes/ActionNetwork/actionNetwork.svg",
+  "n8n-nodes-base.activeCampaign": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/ActiveCampaign/activeCampaign.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/ActiveCampaign/activeCampaign.dark.svg"
+  },
+  "n8n-nodes-base.activeCampaignTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/ActiveCampaign/activeCampaign.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/ActiveCampaign/activeCampaign.dark.svg"
+  },
+  "n8n-nodes-base.acuitySchedulingTrigger": "file:/icons/n8n-nodes-base/dist/nodes/AcuityScheduling/acuityScheduling.png",
+  "n8n-nodes-base.adalo": "file:/icons/n8n-nodes-base/dist/nodes/Adalo/adalo.svg",
+  "n8n-nodes-base.affinity": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Affinity/affinity.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Affinity/affinity.dark.svg"
+  },
+  "n8n-nodes-base.affinityTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Affinity/affinity.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Affinity/affinity.dark.svg"
+  },
+  "n8n-nodes-base.agileCrm": "file:/icons/n8n-nodes-base/dist/nodes/AgileCrm/agilecrm.png",
+  "n8n-nodes-base.airtable": "file:/icons/n8n-nodes-base/dist/nodes/Airtable/airtable.svg",
+  "n8n-nodes-base.airtableTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Airtable/airtable.svg",
+  "n8n-nodes-base.airtop": "file:/icons/n8n-nodes-base/dist/nodes/Airtop/airtop.svg",
+  "n8n-nodes-base.aiTransform": "file:/icons/n8n-nodes-base/dist/nodes/AiTransform/aitransform.svg",
+  "n8n-nodes-base.amqp": "file:/icons/n8n-nodes-base/dist/nodes/Amqp/amqp.svg",
+  "n8n-nodes-base.amqpTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Amqp/amqp.svg",
+  "n8n-nodes-base.apiTemplateIo": "file:/icons/n8n-nodes-base/dist/nodes/ApiTemplateIo/apiTemplateIo.svg",
+  "n8n-nodes-base.asana": "file:/icons/n8n-nodes-base/dist/nodes/Asana/asana.svg",
+  "n8n-nodes-base.asanaTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Asana/asana.svg",
+  "n8n-nodes-base.automizy": "file:/icons/n8n-nodes-base/dist/nodes/Automizy/automizy.png",
+  "n8n-nodes-base.autopilot": "file:/icons/n8n-nodes-base/dist/nodes/Autopilot/autopilot.svg",
+  "n8n-nodes-base.autopilotTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Autopilot/autopilot.svg",
+  "n8n-nodes-base.awsLambda": "file:/icons/n8n-nodes-base/dist/nodes/Aws/lambda.svg",
+  "n8n-nodes-base.awsSns": "file:/icons/n8n-nodes-base/dist/nodes/Aws/sns.svg",
+  "n8n-nodes-base.awsSnsTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Aws/sns.svg",
+  "n8n-nodes-base.bambooHr": "file:/icons/n8n-nodes-base/dist/nodes/BambooHr/bambooHr.png",
+  "n8n-nodes-base.bannerbear": "file:/icons/n8n-nodes-base/dist/nodes/Bannerbear/bannerbear.png",
+  "n8n-nodes-base.baserow": "file:/icons/n8n-nodes-base/dist/nodes/Baserow/baserow.svg",
+  "n8n-nodes-base.beeminder": "file:/icons/n8n-nodes-base/dist/nodes/Beeminder/beeminder.png",
+  "n8n-nodes-base.bitbucketTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Bitbucket/bitbucket.svg",
+  "n8n-nodes-base.bitly": "file:/icons/n8n-nodes-base/dist/nodes/Bitly/bitly.svg",
+  "n8n-nodes-base.bitwarden": "file:/icons/n8n-nodes-base/dist/nodes/Bitwarden/bitwarden.svg",
+  "n8n-nodes-base.box": "file:/icons/n8n-nodes-base/dist/nodes/Box/box.png",
+  "n8n-nodes-base.boxTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Box/box.png",
+  "n8n-nodes-base.Brandfetch": "file:/icons/n8n-nodes-base/dist/nodes/Brandfetch/brandfetch.png",
+  "n8n-nodes-base.sendInBlue": "file:/icons/n8n-nodes-base/dist/nodes/Brevo/brevo.svg",
+  "n8n-nodes-base.sendInBlueTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Brevo/brevo.svg",
+  "n8n-nodes-base.bubble": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Bubble/bubble.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Bubble/bubble.dark.svg"
+  },
+  "n8n-nodes-base.calTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Cal/cal.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Cal/cal.dark.svg"
+  },
+  "n8n-nodes-base.calendlyTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Calendly/calendly.svg",
+  "n8n-nodes-base.chargebee": "file:/icons/n8n-nodes-base/dist/nodes/Chargebee/chargebee.png",
+  "n8n-nodes-base.chargebeeTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Chargebee/chargebee.png",
+  "n8n-nodes-base.circleCi": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/CircleCi/circleCi.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/CircleCi/circleCi.dark.svg"
+  },
+  "n8n-nodes-base.clearbit": "file:/icons/n8n-nodes-base/dist/nodes/Clearbit/clearbit.svg",
+  "n8n-nodes-base.clickUp": "file:/icons/n8n-nodes-base/dist/nodes/ClickUp/clickup.svg",
+  "n8n-nodes-base.clickUpTrigger": "file:/icons/n8n-nodes-base/dist/nodes/ClickUp/clickup.svg",
+  "n8n-nodes-base.clockify": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Clockify/clockify.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Clockify/clockify.dark.svg"
+  },
+  "n8n-nodes-base.clockifyTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Clockify/clockify.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Clockify/clockify.dark.svg"
+  },
+  "n8n-nodes-base.cloudflare": "file:/icons/n8n-nodes-base/dist/nodes/Cloudflare/cloudflare.svg",
+  "n8n-nodes-base.cockpit": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Cockpit/cockpit.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Cockpit/cockpit.dark.svg"
+  },
+  "n8n-nodes-base.coda": "file:/icons/n8n-nodes-base/dist/nodes/Coda/coda.svg",
+  "n8n-nodes-base.code": "file:/icons/n8n-nodes-base/dist/nodes/Code/js.svg",
+  "n8n-nodes-base.coinGecko": "file:/icons/n8n-nodes-base/dist/nodes/CoinGecko/coinGecko.svg",
+  "n8n-nodes-base.compareDatasets": "file:/icons/n8n-nodes-base/dist/nodes/CompareDatasets/compare.svg",
+  "n8n-nodes-base.compression": "fa:file-archive",
+  "n8n-nodes-base.contentful": "file:/icons/n8n-nodes-base/dist/nodes/Contentful/contentful.png",
+  "n8n-nodes-base.convertKit": "file:/icons/n8n-nodes-base/dist/nodes/ConvertKit/convertKit.svg",
+  "n8n-nodes-base.convertKitTrigger": "file:/icons/n8n-nodes-base/dist/nodes/ConvertKit/convertKit.svg",
+  "n8n-nodes-base.copper": "file:/icons/n8n-nodes-base/dist/nodes/Copper/copper.svg",
+  "n8n-nodes-base.copperTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Copper/copper.svg",
+  "n8n-nodes-base.cortex": "file:/icons/n8n-nodes-base/dist/nodes/Cortex/cortex.svg",
+  "n8n-nodes-base.crateDb": "file:/icons/n8n-nodes-base/dist/nodes/CrateDb/cratedb.png",
+  "n8n-nodes-base.cron": "fa:clock",
+  "n8n-nodes-base.crowdDev": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/CrowdDev/crowdDev.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/CrowdDev/crowdDev.dark.svg"
+  },
+  "n8n-nodes-base.crowdDevTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/CrowdDev/crowdDev.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/CrowdDev/crowdDev.dark.svg"
+  },
+  "n8n-nodes-base.crypto": "fa:key",
+  "n8n-nodes-base.customerIo": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/CustomerIo/customerio.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/CustomerIo/customerio.dark.svg"
+  },
+  "n8n-nodes-base.customerIoTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/CustomerIo/customerio.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/CustomerIo/customerio.dark.svg"
+  },
+  "n8n-nodes-base.dataTable": "fa:table",
+  "n8n-nodes-base.dateTime": "fa:clock",
+  "n8n-nodes-base.debugHelper": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/DebugHelper/DebugHelper.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/DebugHelper/DebugHelper.dark.svg"
+  },
+  "n8n-nodes-base.deepL": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/DeepL/deepl.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/DeepL/deepL.dark.svg"
+  },
+  "n8n-nodes-base.demio": "file:/icons/n8n-nodes-base/dist/nodes/Demio/demio.svg",
+  "n8n-nodes-base.dhl": "file:/icons/n8n-nodes-base/dist/nodes/Dhl/dhl.svg",
+  "n8n-nodes-base.discord": "file:/icons/n8n-nodes-base/dist/nodes/Discord/discord.svg",
+  "n8n-nodes-base.discourse": "file:/icons/n8n-nodes-base/dist/nodes/Discourse/discourse.svg",
+  "n8n-nodes-base.disqus": "file:/icons/n8n-nodes-base/dist/nodes/Disqus/disqus.png",
+  "n8n-nodes-base.drift": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Drift/drift.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Drift/drift.dark.svg"
+  },
+  "n8n-nodes-base.dropbox": "file:/icons/n8n-nodes-base/dist/nodes/Dropbox/dropbox.svg",
+  "n8n-nodes-base.dropcontact": "file:/icons/n8n-nodes-base/dist/nodes/Dropcontact/dropcontact.svg",
+  "n8n-nodes-base.e2eTest": "fa:play",
+  "n8n-nodes-base.editImage": "fa:image",
+  "n8n-nodes-base.egoi": "file:/icons/n8n-nodes-base/dist/nodes/Egoi/egoi.svg",
+  "n8n-nodes-base.emailReadImap": "fa:inbox",
+  "n8n-nodes-base.emailSend": "fa:envelope",
+  "n8n-nodes-base.emelia": "file:/icons/n8n-nodes-base/dist/nodes/Emelia/emelia.svg",
+  "n8n-nodes-base.emeliaTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Emelia/emelia.svg",
+  "n8n-nodes-base.erpNext": "file:/icons/n8n-nodes-base/dist/nodes/ERPNext/erpnext.svg",
+  "n8n-nodes-base.errorTrigger": "fa:bug",
+  "n8n-nodes-base.eventbriteTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Eventbrite/eventbrite.png",
+  "n8n-nodes-base.executeCommand": "fa:terminal",
+  "n8n-nodes-base.executionData": "fa:tasks",
+  "n8n-nodes-base.facebookGraphApi": "file:/icons/n8n-nodes-base/dist/nodes/Facebook/facebook.svg",
+  "n8n-nodes-base.facebookTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Facebook/facebook.svg",
+  "n8n-nodes-base.facebookLeadAdsTrigger": "file:/icons/n8n-nodes-base/dist/nodes/FacebookLeadAds/facebook.svg",
+  "n8n-nodes-base.figmaTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Figma/figma.svg",
+  "n8n-nodes-base.filemaker": "file:/icons/n8n-nodes-base/dist/nodes/FileMaker/filemaker.png",
+  "n8n-nodes-base.filter": "fa:filter",
+  "n8n-nodes-base.flow": "file:/icons/n8n-nodes-base/dist/nodes/Flow/flow.svg",
+  "n8n-nodes-base.flowTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Flow/flow.svg",
+  "n8n-nodes-base.form": "file:/icons/n8n-nodes-base/dist/nodes/Form/form.svg",
+  "n8n-nodes-base.formTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Form/form.svg",
+  "n8n-nodes-base.formIoTrigger": "file:/icons/n8n-nodes-base/dist/nodes/FormIo/formio.svg",
+  "n8n-nodes-base.formstackTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Formstack/formstack.svg",
+  "n8n-nodes-base.freshdesk": "file:/icons/n8n-nodes-base/dist/nodes/Freshdesk/freshdesk.svg",
+  "n8n-nodes-base.freshservice": "file:/icons/n8n-nodes-base/dist/nodes/Freshservice/freshservice.svg",
+  "n8n-nodes-base.freshworksCrm": "file:/icons/n8n-nodes-base/dist/nodes/FreshworksCrm/freshworksCrm.svg",
+  "n8n-nodes-base.ftp": "fa:server",
+  "n8n-nodes-base.function": "fa:code",
+  "n8n-nodes-base.functionItem": "fa:code",
+  "n8n-nodes-base.getResponse": "file:/icons/n8n-nodes-base/dist/nodes/GetResponse/getResponse.png",
+  "n8n-nodes-base.getResponseTrigger": "file:/icons/n8n-nodes-base/dist/nodes/GetResponse/getResponse.png",
+  "n8n-nodes-base.ghost": "file:/icons/n8n-nodes-base/dist/nodes/Ghost/ghost.svg",
+  "n8n-nodes-base.git": "file:/icons/n8n-nodes-base/dist/nodes/Git/git.svg",
+  "n8n-nodes-base.github": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Github/github.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Github/github.dark.svg"
+  },
+  "n8n-nodes-base.githubTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Github/github.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Github/github.dark.svg"
+  },
+  "n8n-nodes-base.gitlab": "file:/icons/n8n-nodes-base/dist/nodes/Gitlab/gitlab.svg",
+  "n8n-nodes-base.gitlabTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Gitlab/gitlab.svg",
+  "n8n-nodes-base.gong": "file:/icons/n8n-nodes-base/dist/nodes/Gong/gong.svg",
+  "n8n-nodes-base.gotify": "file:/icons/n8n-nodes-base/dist/nodes/Gotify/gotify.png",
+  "n8n-nodes-base.goToWebinar": "file:/icons/n8n-nodes-base/dist/nodes/GoToWebinar/gotowebinar.svg",
+  "n8n-nodes-base.grafana": "file:/icons/n8n-nodes-base/dist/nodes/Grafana/grafana.svg",
+  "n8n-nodes-base.graphql": "file:/icons/n8n-nodes-base/dist/nodes/GraphQL/graphql.png",
+  "n8n-nodes-base.grist": "file:/icons/n8n-nodes-base/dist/nodes/Grist/grist.svg",
+  "n8n-nodes-base.gumroadTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Gumroad/gumroad.png",
+  "n8n-nodes-base.hackerNews": "file:/icons/n8n-nodes-base/dist/nodes/HackerNews/hackernews.png",
+  "n8n-nodes-base.haloPSA": "file:/icons/n8n-nodes-base/dist/nodes/HaloPSA/halopsa.svg",
+  "n8n-nodes-base.harvest": "file:/icons/n8n-nodes-base/dist/nodes/Harvest/harvest.png",
+  "n8n-nodes-base.helpScout": "file:/icons/n8n-nodes-base/dist/nodes/HelpScout/helpScout.svg",
+  "n8n-nodes-base.helpScoutTrigger": "file:/icons/n8n-nodes-base/dist/nodes/HelpScout/helpScout.svg",
+  "n8n-nodes-base.highLevel": "file:/icons/n8n-nodes-base/dist/nodes/HighLevel/highLevel.svg",
+  "n8n-nodes-base.homeAssistant": "file:/icons/n8n-nodes-base/dist/nodes/HomeAssistant/homeAssistant.svg",
+  "n8n-nodes-base.html": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Html/html.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Html/html.dark.svg"
+  },
+  "n8n-nodes-base.htmlExtract": "fa:cut",
+  "n8n-nodes-base.httpRequest": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/HttpRequest/httprequest.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/HttpRequest/httprequest.dark.svg"
+  },
+  "n8n-nodes-base.hubspot": "file:/icons/n8n-nodes-base/dist/nodes/Hubspot/hubspot.svg",
+  "n8n-nodes-base.hubspotTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Hubspot/hubspot.svg",
+  "n8n-nodes-base.humanticAi": "file:/icons/n8n-nodes-base/dist/nodes/HumanticAI/humanticai.svg",
+  "n8n-nodes-base.hunter": "file:/icons/n8n-nodes-base/dist/nodes/Hunter/hunter.png",
+  "n8n-nodes-base.iCal": "fa:calendar",
+  "n8n-nodes-base.if": "fa:map-signs",
+  "n8n-nodes-base.intercom": "file:/icons/n8n-nodes-base/dist/nodes/Intercom/intercom.svg",
+  "n8n-nodes-base.interval": "fa:hourglass",
+  "n8n-nodes-base.invoiceNinja": "file:/icons/n8n-nodes-base/dist/nodes/InvoiceNinja/invoiceNinja.svg",
+  "n8n-nodes-base.invoiceNinjaTrigger": "file:/icons/n8n-nodes-base/dist/nodes/InvoiceNinja/invoiceNinja.svg",
+  "n8n-nodes-base.itemLists": "file:/icons/n8n-nodes-base/dist/nodes/ItemLists/itemLists.svg",
+  "n8n-nodes-base.iterable": "file:/icons/n8n-nodes-base/dist/nodes/Iterable/iterable.png",
+  "n8n-nodes-base.jenkins": "file:/icons/n8n-nodes-base/dist/nodes/Jenkins/jenkins.svg",
+  "n8n-nodes-base.jinaAi": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/JinaAI/jinaAi.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/JinaAI/jinaAi.dark.svg"
+  },
+  "n8n-nodes-base.jira": "file:/icons/n8n-nodes-base/dist/nodes/Jira/jira.svg",
+  "n8n-nodes-base.jiraTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Jira/jira.svg",
+  "n8n-nodes-base.jotFormTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/JotForm/jotform.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/JotForm/jotform.dark.svg"
+  },
+  "n8n-nodes-base.jwt": "file:/icons/n8n-nodes-base/dist/nodes/Jwt/jwt.svg",
+  "n8n-nodes-base.kafka": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Kafka/kafka.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Kafka/kafka.dark.svg"
+  },
+  "n8n-nodes-base.kafkaTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Kafka/kafka.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Kafka/kafka.dark.svg"
+  },
+  "n8n-nodes-base.keap": "file:/icons/n8n-nodes-base/dist/nodes/Keap/keap.png",
+  "n8n-nodes-base.keapTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Keap/keap.png",
+  "n8n-nodes-base.kitemaker": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Kitemaker/kitemaker.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Kitemaker/kitemaker.dark.svg"
+  },
+  "n8n-nodes-base.koBoToolbox": "file:/icons/n8n-nodes-base/dist/nodes/KoBoToolbox/koBoToolbox.svg",
+  "n8n-nodes-base.koBoToolboxTrigger": "file:/icons/n8n-nodes-base/dist/nodes/KoBoToolbox/koBoToolbox.svg",
+  "n8n-nodes-base.ldap": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Ldap/ldap.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Ldap/ldap.dark.svg"
+  },
+  "n8n-nodes-base.lemlist": "file:/icons/n8n-nodes-base/dist/nodes/Lemlist/lemlist.svg",
+  "n8n-nodes-base.lemlistTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Lemlist/lemlist.svg",
+  "n8n-nodes-base.line": "file:/icons/n8n-nodes-base/dist/nodes/Line/line.png",
+  "n8n-nodes-base.linear": "file:/icons/n8n-nodes-base/dist/nodes/Linear/linear.svg",
+  "n8n-nodes-base.linearTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Linear/linear.svg",
+  "n8n-nodes-base.lingvaNex": "file:/icons/n8n-nodes-base/dist/nodes/LingvaNex/lingvanex.png",
+  "n8n-nodes-base.linkedIn": "file:/icons/n8n-nodes-base/dist/nodes/LinkedIn/linkedin.svg",
+  "n8n-nodes-base.localFileTrigger": "fa:folder-open",
+  "n8n-nodes-base.loneScale": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/LoneScale/loneScale.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/LoneScale/loneScale.dark.svg"
+  },
+  "n8n-nodes-base.loneScaleTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/LoneScale/loneScale.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/LoneScale/loneScale.dark.svg"
+  },
+  "n8n-nodes-base.magento2": "file:/icons/n8n-nodes-base/dist/nodes/Magento/magento.svg",
+  "n8n-nodes-base.mailcheck": "file:/icons/n8n-nodes-base/dist/nodes/Mailcheck/mailcheck.svg",
+  "n8n-nodes-base.mailchimp": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Mailchimp/mailchimp.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Mailchimp/mailchimp.dark.svg"
+  },
+  "n8n-nodes-base.mailchimpTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Mailchimp/mailchimp.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Mailchimp/mailchimp.dark.svg"
+  },
+  "n8n-nodes-base.mailerLite": "file:/icons/n8n-nodes-base/dist/nodes/MailerLite/MailerLite.svg",
+  "n8n-nodes-base.mailerLiteTrigger": "file:/icons/n8n-nodes-base/dist/nodes/MailerLite/MailerLite.svg",
+  "n8n-nodes-base.mailgun": "file:/icons/n8n-nodes-base/dist/nodes/Mailgun/mailgun.svg",
+  "n8n-nodes-base.mailjet": "file:/icons/n8n-nodes-base/dist/nodes/Mailjet/mailjet.svg",
+  "n8n-nodes-base.mailjetTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Mailjet/mailjet.svg",
+  "n8n-nodes-base.mandrill": "file:/icons/n8n-nodes-base/dist/nodes/Mandrill/mandrill.svg",
+  "n8n-nodes-base.manualTrigger": "fa:mouse-pointer",
+  "n8n-nodes-base.markdown": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Markdown/markdown.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Markdown/markdown.dark.svg"
+  },
+  "n8n-nodes-base.marketstack": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Marketstack/marketstack.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Marketstack/marketstack.dark.svg"
+  },
+  "n8n-nodes-base.matrix": "file:/icons/n8n-nodes-base/dist/nodes/Matrix/matrix.png",
+  "n8n-nodes-base.mattermost": "file:/icons/n8n-nodes-base/dist/nodes/Mattermost/v1/mattermost.svg",
+  "n8n-nodes-base.mautic": "file:/icons/n8n-nodes-base/dist/nodes/Mautic/mautic.svg",
+  "n8n-nodes-base.mauticTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Mautic/mautic.svg",
+  "n8n-nodes-base.medium": "file:/icons/n8n-nodes-base/dist/nodes/Medium/medium.png",
+  "n8n-nodes-base.merge": "file:/icons/n8n-nodes-base/dist/nodes/Merge/merge.svg",
+  "n8n-nodes-base.messageBird": "file:/icons/n8n-nodes-base/dist/nodes/MessageBird/messagebird.svg",
+  "n8n-nodes-base.metabase": "file:/icons/n8n-nodes-base/dist/nodes/Metabase/metabase.svg",
+  "n8n-nodes-base.mindee": "file:/icons/n8n-nodes-base/dist/nodes/Mindee/mindee.svg",
+  "n8n-nodes-base.misp": "file:/icons/n8n-nodes-base/dist/nodes/Misp/misp.svg",
+  "n8n-nodes-base.mistralAi": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/MistralAI/mistralAi.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/MistralAI/mistralAi.svg"
+  },
+  "n8n-nodes-base.mocean": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Mocean/mocean.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Mocean/mocean.dark.svg"
+  },
+  "n8n-nodes-base.mondayCom": "file:/icons/n8n-nodes-base/dist/nodes/MondayCom/mondayCom.svg",
+  "n8n-nodes-base.mongoDb": "file:/icons/n8n-nodes-base/dist/nodes/MongoDb/mongodb.svg",
+  "n8n-nodes-base.monicaCrm": "file:/icons/n8n-nodes-base/dist/nodes/MonicaCrm/monicaCrm.png",
+  "n8n-nodes-base.moveBinaryData": "fa:exchange-alt",
+  "n8n-nodes-base.mqtt": "file:/icons/n8n-nodes-base/dist/nodes/MQTT/mqtt.svg",
+  "n8n-nodes-base.mqttTrigger": "file:/icons/n8n-nodes-base/dist/nodes/MQTT/mqtt.svg",
+  "n8n-nodes-base.msg91": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Msg91/msg91.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Msg91/msg91.dark.svg"
+  },
+  "n8n-nodes-base.mySql": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/MySql/mysql.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/MySql/mysql.dark.svg"
+  },
+  "n8n-nodes-base.n8n": "file:/icons/n8n-nodes-base/dist/nodes/N8n/n8n.svg",
+  "n8n-nodes-base.n8nTrainingCustomerDatastore": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/N8nTrainingCustomerDatastore/n8nTrainingCustomerDatastore.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/N8nTrainingCustomerDatastore/n8nTrainingCustomerDatastore.dark.svg"
+  },
+  "n8n-nodes-base.n8nTrainingCustomerMessenger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/N8nTrainingCustomerMessenger/n8nTrainingCustomerMessenger.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/N8nTrainingCustomerMessenger/n8nTrainingCustomerMessenger.dark.svg"
+  },
+  "n8n-nodes-base.n8nTrigger": "file:/icons/n8n-nodes-base/dist/nodes/N8nTrigger/n8nTrigger.svg",
+  "n8n-nodes-base.nasa": "file:/icons/n8n-nodes-base/dist/nodes/Nasa/nasa.png",
+  "n8n-nodes-base.netlify": "file:/icons/n8n-nodes-base/dist/nodes/Netlify/netlify.svg",
+  "n8n-nodes-base.netlifyTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Netlify/netlify.svg",
+  "n8n-nodes-base.nextCloud": "file:/icons/n8n-nodes-base/dist/nodes/NextCloud/nextcloud.svg",
+  "n8n-nodes-base.nocoDb": "file:/icons/n8n-nodes-base/dist/nodes/NocoDB/nocodb.svg",
+  "n8n-nodes-base.noOp": "fa:arrow-right",
+  "n8n-nodes-base.notion": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Notion/notion.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Notion/notion.dark.svg"
+  },
+  "n8n-nodes-base.notionTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Notion/notion.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Notion/notion.dark.svg"
+  },
+  "n8n-nodes-base.npm": "file:/icons/n8n-nodes-base/dist/nodes/Npm/npm.svg",
+  "n8n-nodes-base.odoo": "file:/icons/n8n-nodes-base/dist/nodes/Odoo/odoo.svg",
+  "n8n-nodes-base.okta": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Okta/Okta.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Okta/Okta.dark.svg"
+  },
+  "n8n-nodes-base.oneSimpleApi": "file:/icons/n8n-nodes-base/dist/nodes/OneSimpleApi/onesimpleapi.svg",
+  "n8n-nodes-base.onfleet": "file:/icons/n8n-nodes-base/dist/nodes/Onfleet/Onfleet.svg",
+  "n8n-nodes-base.onfleetTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Onfleet/Onfleet.svg",
+  "n8n-nodes-base.openAi": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/OpenAi/openAi.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/OpenAi/openAi.dark.svg"
+  },
+  "n8n-nodes-base.openThesaurus": "file:/icons/n8n-nodes-base/dist/nodes/OpenThesaurus/openthesaurus.png",
+  "n8n-nodes-base.openWeatherMap": "file:/icons/n8n-nodes-base/dist/nodes/OpenWeatherMap/openWeatherMap.svg",
+  "n8n-nodes-base.orbit": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Orbit/orbit.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Orbit/orbit.dark.svg"
+  },
+  "n8n-nodes-base.oura": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Oura/oura.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Oura/oura.dark.svg"
+  },
+  "n8n-nodes-base.paddle": "file:/icons/n8n-nodes-base/dist/nodes/Paddle/paddle.png",
+  "n8n-nodes-base.pagerDuty": "file:/icons/n8n-nodes-base/dist/nodes/PagerDuty/pagerDuty.svg",
+  "n8n-nodes-base.payPal": "file:/icons/n8n-nodes-base/dist/nodes/PayPal/paypal.svg",
+  "n8n-nodes-base.payPalTrigger": "file:/icons/n8n-nodes-base/dist/nodes/PayPal/paypal.svg",
+  "n8n-nodes-base.peekalink": "file:/icons/n8n-nodes-base/dist/nodes/Peekalink/peekalink.png",
+  "n8n-nodes-base.perplexity": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Perplexity/perplexity.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Perplexity/perplexity.dark.svg"
+  },
+  "n8n-nodes-base.phantombuster": "file:/icons/n8n-nodes-base/dist/nodes/Phantombuster/phantombuster.png",
+  "n8n-nodes-base.philipsHue": "file:/icons/n8n-nodes-base/dist/nodes/PhilipsHue/philipshue.png",
+  "n8n-nodes-base.pipedrive": "file:/icons/n8n-nodes-base/dist/nodes/Pipedrive/pipedrive.svg",
+  "n8n-nodes-base.pipedriveTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Pipedrive/pipedrive.svg",
+  "n8n-nodes-base.plivo": "file:/icons/n8n-nodes-base/dist/nodes/Plivo/plivo.svg",
+  "n8n-nodes-base.postBin": "file:/icons/n8n-nodes-base/dist/nodes/PostBin/postbin.svg",
+  "n8n-nodes-base.postgres": "file:/icons/n8n-nodes-base/dist/nodes/Postgres/postgres.svg",
+  "n8n-nodes-base.postgresTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Postgres/postgres.svg",
+  "n8n-nodes-base.postHog": "file:/icons/n8n-nodes-base/dist/nodes/PostHog/postHog.svg",
+  "n8n-nodes-base.postmarkTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Postmark/postmark.png",
+  "n8n-nodes-base.profitWell": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/ProfitWell/profitwell.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/ProfitWell/profitwell.dark.svg"
+  },
+  "n8n-nodes-base.pushbullet": "file:/icons/n8n-nodes-base/dist/nodes/Pushbullet/pushbullet.svg",
+  "n8n-nodes-base.pushcut": "file:/icons/n8n-nodes-base/dist/nodes/Pushcut/pushcut.png",
+  "n8n-nodes-base.pushcutTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Pushcut/pushcut.png",
+  "n8n-nodes-base.pushover": "file:/icons/n8n-nodes-base/dist/nodes/Pushover/pushover.svg",
+  "n8n-nodes-base.questDb": "file:/icons/n8n-nodes-base/dist/nodes/QuestDb/questdb.png",
+  "n8n-nodes-base.quickbase": "file:/icons/n8n-nodes-base/dist/nodes/QuickBase/quickbase.png",
+  "n8n-nodes-base.quickbooks": "file:/icons/n8n-nodes-base/dist/nodes/QuickBooks/quickbooks.svg",
+  "n8n-nodes-base.quickChart": "file:/icons/n8n-nodes-base/dist/nodes/QuickChart/quickChart.svg",
+  "n8n-nodes-base.rabbitmq": "file:/icons/n8n-nodes-base/dist/nodes/RabbitMQ/rabbitmq.svg",
+  "n8n-nodes-base.rabbitmqTrigger": "file:/icons/n8n-nodes-base/dist/nodes/RabbitMQ/rabbitmq.svg",
+  "n8n-nodes-base.raindrop": "file:/icons/n8n-nodes-base/dist/nodes/Raindrop/raindrop.svg",
+  "n8n-nodes-base.readBinaryFile": "fa:file-import",
+  "n8n-nodes-base.readBinaryFiles": "fa:file-import",
+  "n8n-nodes-base.readPDF": "fa:file-pdf",
+  "n8n-nodes-base.reddit": "file:/icons/n8n-nodes-base/dist/nodes/Reddit/reddit.svg",
+  "n8n-nodes-base.redis": "file:/icons/n8n-nodes-base/dist/nodes/Redis/redis.svg",
+  "n8n-nodes-base.redisTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Redis/redis.svg",
+  "n8n-nodes-base.renameKeys": "fa:edit",
+  "n8n-nodes-base.respondToWebhook": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/RespondToWebhook/webhook.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/RespondToWebhook/webhook.dark.svg"
+  },
+  "n8n-nodes-base.rocketchat": "file:/icons/n8n-nodes-base/dist/nodes/Rocketchat/rocketchat.svg",
+  "n8n-nodes-base.rssFeedRead": "fa:rss",
+  "n8n-nodes-base.rssFeedReadTrigger": "fa:rss",
+  "n8n-nodes-base.rundeck": "file:/icons/n8n-nodes-base/dist/nodes/Rundeck/rundeck.png",
+  "n8n-nodes-base.s3": "file:/icons/n8n-nodes-base/dist/nodes/S3/s3.png",
+  "n8n-nodes-base.salesforce": "file:/icons/n8n-nodes-base/dist/nodes/Salesforce/salesforce.svg",
+  "n8n-nodes-base.salesforceTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Salesforce/salesforce.svg",
+  "n8n-nodes-base.salesmate": "file:/icons/n8n-nodes-base/dist/nodes/Salesmate/salesmate.png",
+  "n8n-nodes-base.scheduleTrigger": "fa:clock",
+  "n8n-nodes-base.seaTable": "file:/icons/n8n-nodes-base/dist/nodes/SeaTable/seaTable.svg",
+  "n8n-nodes-base.seaTableTrigger": "file:/icons/n8n-nodes-base/dist/nodes/SeaTable/seaTable.svg",
+  "n8n-nodes-base.securityScorecard": "file:/icons/n8n-nodes-base/dist/nodes/SecurityScorecard/securityScorecard.svg",
+  "n8n-nodes-base.segment": "file:/icons/n8n-nodes-base/dist/nodes/Segment/segment.svg",
+  "n8n-nodes-base.sendGrid": "file:/icons/n8n-nodes-base/dist/nodes/SendGrid/sendGrid.svg",
+  "n8n-nodes-base.sendy": "file:/icons/n8n-nodes-base/dist/nodes/Sendy/sendy.png",
+  "n8n-nodes-base.sentryIo": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/SentryIo/sentryio.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/SentryIo/sentryio.dark.svg"
+  },
+  "n8n-nodes-base.serviceNow": "file:/icons/n8n-nodes-base/dist/nodes/ServiceNow/servicenow.svg",
+  "n8n-nodes-base.set": "fa:pen",
+  "n8n-nodes-base.shopify": "file:/icons/n8n-nodes-base/dist/nodes/Shopify/shopify.svg",
+  "n8n-nodes-base.shopifyTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Shopify/shopify.svg",
+  "n8n-nodes-base.signl4": "file:/icons/n8n-nodes-base/dist/nodes/Signl4/signl4.png",
+  "n8n-nodes-base.simulate": "fa:arrow-right",
+  "n8n-nodes-base.simulateTrigger": "fa:arrow-right",
+  "n8n-nodes-base.slack": "file:/icons/n8n-nodes-base/dist/nodes/Slack/slack.svg",
+  "n8n-nodes-base.slackTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Slack/slack.svg",
+  "n8n-nodes-base.sms77": "file:/icons/n8n-nodes-base/dist/nodes/Sms77/seven.svg",
+  "n8n-nodes-base.snowflake": "file:/icons/n8n-nodes-base/dist/nodes/Snowflake/snowflake.svg",
+  "n8n-nodes-base.splitInBatches": "fa:sync",
+  "n8n-nodes-base.splunk": "file:/icons/n8n-nodes-base/dist/nodes/Splunk/splunk.svg",
+  "n8n-nodes-base.spontit": "file:/icons/n8n-nodes-base/dist/nodes/Spontit/spontit.png",
+  "n8n-nodes-base.spotify": "file:/icons/n8n-nodes-base/dist/nodes/Spotify/spotify.svg",
+  "n8n-nodes-base.spreadsheetFile": "fa:table",
+  "n8n-nodes-base.sseTrigger": "fa:cloud-download-alt",
+  "n8n-nodes-base.ssh": "fa:terminal",
+  "n8n-nodes-base.stackby": "file:/icons/n8n-nodes-base/dist/nodes/Stackby/stackby.png",
+  "n8n-nodes-base.start": "fa:play",
+  "n8n-nodes-base.stickyNote": "fa:sticky-note",
+  "n8n-nodes-base.stopAndError": "fa:exclamation-triangle",
+  "n8n-nodes-base.storyblok": "file:/icons/n8n-nodes-base/dist/nodes/Storyblok/storyblok.svg",
+  "n8n-nodes-base.strapi": "file:/icons/n8n-nodes-base/dist/nodes/Strapi/strapi.svg",
+  "n8n-nodes-base.strava": "file:/icons/n8n-nodes-base/dist/nodes/Strava/strava.svg",
+  "n8n-nodes-base.stravaTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Strava/strava.svg",
+  "n8n-nodes-base.stripe": "file:/icons/n8n-nodes-base/dist/nodes/Stripe/stripe.svg",
+  "n8n-nodes-base.stripeTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Stripe/stripe.svg",
+  "n8n-nodes-base.supabase": "file:/icons/n8n-nodes-base/dist/nodes/Supabase/supabase.svg",
+  "n8n-nodes-base.surveyMonkeyTrigger": "file:/icons/n8n-nodes-base/dist/nodes/SurveyMonkey/surveyMonkey.svg",
+  "n8n-nodes-base.switch": "fa:map-signs",
+  "n8n-nodes-base.syncroMsp": "file:/icons/n8n-nodes-base/dist/nodes/SyncroMSP/v1/syncromsp.png",
+  "n8n-nodes-base.taiga": "file:/icons/n8n-nodes-base/dist/nodes/Taiga/taiga.svg",
+  "n8n-nodes-base.taigaTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Taiga/taiga.svg",
+  "n8n-nodes-base.tapfiliate": "file:/icons/n8n-nodes-base/dist/nodes/Tapfiliate/tapfiliate.svg",
+  "n8n-nodes-base.telegram": "file:/icons/n8n-nodes-base/dist/nodes/Telegram/telegram.svg",
+  "n8n-nodes-base.telegramTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Telegram/telegram.svg",
+  "n8n-nodes-base.theHive": "file:/icons/n8n-nodes-base/dist/nodes/TheHive/thehive.svg",
+  "n8n-nodes-base.theHiveTrigger": "file:/icons/n8n-nodes-base/dist/nodes/TheHive/thehive.svg",
+  "n8n-nodes-base.theHiveProject": "file:/icons/n8n-nodes-base/dist/nodes/TheHiveProject/thehiveproject.svg",
+  "n8n-nodes-base.theHiveProjectTrigger": "file:/icons/n8n-nodes-base/dist/nodes/TheHiveProject/thehiveproject.svg",
+  "n8n-nodes-base.timescaleDb": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/TimescaleDb/timescaleDb.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/TimescaleDb/timescaleDb.dark.svg"
+  },
+  "n8n-nodes-base.todoist": "file:/icons/n8n-nodes-base/dist/nodes/Todoist/todoist.svg",
+  "n8n-nodes-base.togglTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Toggl/toggl.png",
+  "n8n-nodes-base.totp": "fa:fingerprint",
+  "n8n-nodes-base.travisCi": "file:/icons/n8n-nodes-base/dist/nodes/TravisCi/travisci.png",
+  "n8n-nodes-base.trello": "file:/icons/n8n-nodes-base/dist/nodes/Trello/trello.svg",
+  "n8n-nodes-base.trelloTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Trello/trello.svg",
+  "n8n-nodes-base.twake": "file:/icons/n8n-nodes-base/dist/nodes/Twake/twake.png",
+  "n8n-nodes-base.twilio": "file:/icons/n8n-nodes-base/dist/nodes/Twilio/twilio.svg",
+  "n8n-nodes-base.twilioTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Twilio/twilio.svg",
+  "n8n-nodes-base.twist": "file:/icons/n8n-nodes-base/dist/nodes/Twist/twist.png",
+  "n8n-nodes-base.twitter": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Twitter/x.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Twitter/x.dark.svg"
+  },
+  "n8n-nodes-base.typeformTrigger": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Typeform/typeform.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Typeform/typeform.dark.svg"
+  },
+  "n8n-nodes-base.unleashedSoftware": "file:/icons/n8n-nodes-base/dist/nodes/UnleashedSoftware/unleashedSoftware.png",
+  "n8n-nodes-base.uplead": "file:/icons/n8n-nodes-base/dist/nodes/Uplead/uplead.png",
+  "n8n-nodes-base.uproc": "file:/icons/n8n-nodes-base/dist/nodes/UProc/uproc.png",
+  "n8n-nodes-base.uptimeRobot": "file:/icons/n8n-nodes-base/dist/nodes/UptimeRobot/uptimerobot.svg",
+  "n8n-nodes-base.urlScanIo": "file:/icons/n8n-nodes-base/dist/nodes/UrlScanIo/urlScanIo.svg",
+  "n8n-nodes-base.vero": "file:/icons/n8n-nodes-base/dist/nodes/Vero/vero.svg",
+  "n8n-nodes-base.vonage": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Vonage/vonage.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Vonage/vonage.dark.svg"
+  },
+  "n8n-nodes-base.wait": "fa:pause-circle",
+  "n8n-nodes-base.webflow": "file:/icons/n8n-nodes-base/dist/nodes/Webflow/webflow.svg",
+  "n8n-nodes-base.webflowTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Webflow/webflow.svg",
+  "n8n-nodes-base.webhook": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Webhook/webhook.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Webhook/webhook.dark.svg"
+  },
+  "n8n-nodes-base.wekan": "file:/icons/n8n-nodes-base/dist/nodes/Wekan/wekan.svg",
+  "n8n-nodes-base.whatsApp": "file:/icons/n8n-nodes-base/dist/nodes/WhatsApp/whatsapp.svg",
+  "n8n-nodes-base.whatsAppTrigger": "file:/icons/n8n-nodes-base/dist/nodes/WhatsApp/whatsapp.svg",
+  "n8n-nodes-base.wise": "file:/icons/n8n-nodes-base/dist/nodes/Wise/wise.svg",
+  "n8n-nodes-base.wiseTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Wise/wise.svg",
+  "n8n-nodes-base.wooCommerce": "file:/icons/n8n-nodes-base/dist/nodes/WooCommerce/wooCommerce.svg",
+  "n8n-nodes-base.wooCommerceTrigger": "file:/icons/n8n-nodes-base/dist/nodes/WooCommerce/wooCommerce.svg",
+  "n8n-nodes-base.wordpress": "file:/icons/n8n-nodes-base/dist/nodes/Wordpress/wordpress.svg",
+  "n8n-nodes-base.workableTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Workable/workable.png",
+  "n8n-nodes-base.workflowTrigger": "fa:network-wired",
+  "n8n-nodes-base.writeBinaryFile": "fa:file-export",
+  "n8n-nodes-base.wufooTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Wufoo/wufoo.png",
+  "n8n-nodes-base.xero": "file:/icons/n8n-nodes-base/dist/nodes/Xero/xero.svg",
+  "n8n-nodes-base.xml": "fa:file-code",
+  "n8n-nodes-base.yourls": "file:/icons/n8n-nodes-base/dist/nodes/Yourls/yourls.png",
+  "n8n-nodes-base.zammad": "file:/icons/n8n-nodes-base/dist/nodes/Zammad/zammad.svg",
+  "n8n-nodes-base.zendesk": "file:/icons/n8n-nodes-base/dist/nodes/Zendesk/zendesk.svg",
+  "n8n-nodes-base.zendeskTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Zendesk/zendesk.svg",
+  "n8n-nodes-base.zohoCrm": "file:/icons/n8n-nodes-base/dist/nodes/Zoho/zoho.svg",
+  "n8n-nodes-base.zoom": "file:/icons/n8n-nodes-base/dist/nodes/Zoom/zoom.svg",
+  "n8n-nodes-base.zulip": "file:/icons/n8n-nodes-base/dist/nodes/Zulip/zulip.svg",
+  "n8n-nodes-base.awsCertificateManager": "file:/icons/n8n-nodes-base/dist/nodes/Aws/CertificateManager/acm.svg",
+  "n8n-nodes-base.awsCognito": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Aws/Cognito/cognito.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Aws/Cognito/cognito.svg"
+  },
+  "n8n-nodes-base.awsComprehend": "file:/icons/n8n-nodes-base/dist/nodes/Aws/Comprehend/comprehend.svg",
+  "n8n-nodes-base.awsDynamoDb": "file:/icons/n8n-nodes-base/dist/nodes/Aws/DynamoDB/dynamodb.svg",
+  "n8n-nodes-base.awsElb": "file:/icons/n8n-nodes-base/dist/nodes/Aws/ELB/elb.svg",
+  "n8n-nodes-base.awsIam": "file:/icons/n8n-nodes-base/dist/nodes/Aws/IAM/AwsIam.svg",
+  "n8n-nodes-base.awsRekognition": "file:/icons/n8n-nodes-base/dist/nodes/Aws/Rekognition/rekognition.svg",
+  "n8n-nodes-base.awsS3": "file:/icons/n8n-nodes-base/dist/nodes/Aws/S3/s3.svg",
+  "n8n-nodes-base.awsSes": "file:/icons/n8n-nodes-base/dist/nodes/Aws/SES/ses.svg",
+  "n8n-nodes-base.awsSqs": "file:/icons/n8n-nodes-base/dist/nodes/Aws/SQS/sqs.svg",
+  "n8n-nodes-base.awsTextract": "file:/icons/n8n-nodes-base/dist/nodes/Aws/Textract/textract.svg",
+  "n8n-nodes-base.awsTranscribe": "file:/icons/n8n-nodes-base/dist/nodes/Aws/Transcribe/transcribe.svg",
+  "n8n-nodes-base.ciscoWebex": "file:/icons/n8n-nodes-base/dist/nodes/Cisco/Webex/ciscoWebex.png",
+  "n8n-nodes-base.ciscoWebexTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Cisco/Webex/ciscoWebex.png",
+  "n8n-nodes-base.elasticsearch": "file:/icons/n8n-nodes-base/dist/nodes/Elastic/Elasticsearch/elasticsearch.svg",
+  "n8n-nodes-base.elasticSecurity": "file:/icons/n8n-nodes-base/dist/nodes/Elastic/ElasticSecurity/elasticSecurity.svg",
+  "n8n-nodes-base.executeWorkflow": "fa:sign-in-alt",
+  "n8n-nodes-base.executeWorkflowTrigger": "fa:sign-out-alt",
+  "n8n-nodes-base.convertToFile": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Files/ConvertToFile/convertToFile.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Files/ConvertToFile/convertToFile.dark.svg"
+  },
+  "n8n-nodes-base.extractFromFile": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Files/ExtractFromFile/extractFromFile.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Files/ExtractFromFile/extractFromFile.dark.svg"
+  },
+  "n8n-nodes-base.readWriteFile": "file:/icons/n8n-nodes-base/dist/nodes/Files/ReadWriteFile/readWriteFile.svg",
+  "n8n-nodes-base.googleAds": "file:/icons/n8n-nodes-base/dist/nodes/Google/Ads/googleAds.svg",
+  "n8n-nodes-base.googleAnalytics": "file:/icons/n8n-nodes-base/dist/nodes/Google/Analytics/analytics.svg",
+  "n8n-nodes-base.googleBigQuery": "file:/icons/n8n-nodes-base/dist/nodes/Google/BigQuery/googleBigQuery.svg",
+  "n8n-nodes-base.googleBooks": "file:/icons/n8n-nodes-base/dist/nodes/Google/Books/googlebooks.svg",
+  "n8n-nodes-base.googleBusinessProfile": "file:/icons/n8n-nodes-base/dist/nodes/Google/BusinessProfile/googleBusinessProfile.svg",
+  "n8n-nodes-base.googleBusinessProfileTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Google/BusinessProfile/googleBusinessProfile.svg",
+  "n8n-nodes-base.googleCalendar": "file:/icons/n8n-nodes-base/dist/nodes/Google/Calendar/googleCalendar.svg",
+  "n8n-nodes-base.googleCalendarTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Google/Calendar/googleCalendar.svg",
+  "n8n-nodes-base.googleChat": "file:/icons/n8n-nodes-base/dist/nodes/Google/Chat/googleChat.svg",
+  "n8n-nodes-base.googleCloudNaturalLanguage": "file:/icons/n8n-nodes-base/dist/nodes/Google/CloudNaturalLanguage/googlecloudnaturallanguage.png",
+  "n8n-nodes-base.googleCloudStorage": "file:/icons/n8n-nodes-base/dist/nodes/Google/CloudStorage/googleCloudStorage.svg",
+  "n8n-nodes-base.googleContacts": "file:/icons/n8n-nodes-base/dist/nodes/Google/Contacts/googleContacts.png",
+  "n8n-nodes-base.googleDocs": "file:/icons/n8n-nodes-base/dist/nodes/Google/Docs/googleDocs.svg",
+  "n8n-nodes-base.googleDrive": "file:/icons/n8n-nodes-base/dist/nodes/Google/Drive/googleDrive.svg",
+  "n8n-nodes-base.googleDriveTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Google/Drive/googleDrive.svg",
+  "n8n-nodes-base.gmail": "file:/icons/n8n-nodes-base/dist/nodes/Google/Gmail/gmail.svg",
+  "n8n-nodes-base.gmailTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Google/Gmail/gmail.svg",
+  "n8n-nodes-base.gSuiteAdmin": "file:/icons/n8n-nodes-base/dist/nodes/Google/GSuiteAdmin/gSuiteAdmin.svg",
+  "n8n-nodes-base.googlePerspective": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Google/Perspective/googlePerspective.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Google/Perspective/googlePerspective.dark.svg"
+  },
+  "n8n-nodes-base.googleSheets": "file:/icons/n8n-nodes-base/dist/nodes/Google/Sheet/googleSheets.svg",
+  "n8n-nodes-base.googleSheetsTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Google/Sheet/googleSheets.svg",
+  "n8n-nodes-base.googleSlides": "file:/icons/n8n-nodes-base/dist/nodes/Google/Slides/googleslides.svg",
+  "n8n-nodes-base.googleTasks": "file:/icons/n8n-nodes-base/dist/nodes/Google/Task/googleTasks.svg",
+  "n8n-nodes-base.googleTranslate": "file:/icons/n8n-nodes-base/dist/nodes/Google/Translate/googletranslate.png",
+  "n8n-nodes-base.youTube": "file:/icons/n8n-nodes-base/dist/nodes/Google/YouTube/youTube.png",
+  "n8n-nodes-base.azureCosmosDb": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/AzureCosmosDb/AzureCosmosDb.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/AzureCosmosDb/AzureCosmosDb.svg"
+  },
+  "n8n-nodes-base.microsoftDynamicsCrm": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Dynamics/microsoftDynamicsCrm.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Dynamics/microsoftDynamicsCrm.dark.svg"
+  },
+  "n8n-nodes-base.microsoftEntra": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Entra/microsoftEntra.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Entra/microsoftEntra.dark.svg"
+  },
+  "n8n-nodes-base.microsoftExcel": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Excel/excel.svg",
+  "n8n-nodes-base.microsoftGraphSecurity": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/GraphSecurity/microsoftGraph.svg",
+  "n8n-nodes-base.microsoftOneDrive": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/OneDrive/oneDrive.svg",
+  "n8n-nodes-base.microsoftOneDriveTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/OneDrive/oneDrive.svg",
+  "n8n-nodes-base.microsoftOutlook": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Outlook/outlook.svg",
+  "n8n-nodes-base.microsoftOutlookTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Outlook/outlook.svg",
+  "n8n-nodes-base.microsoftSharePoint": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/SharePoint/microsoftSharePoint.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/SharePoint/microsoftSharePoint.svg"
+  },
+  "n8n-nodes-base.microsoftSql": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Sql/mssql.svg",
+  "n8n-nodes-base.azureStorage": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Storage/azureStorage.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Storage/azureStorage.dark.svg"
+  },
+  "n8n-nodes-base.microsoftTeams": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Teams/teams.svg",
+  "n8n-nodes-base.microsoftTeamsTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/Teams/teams.svg",
+  "n8n-nodes-base.microsoftToDo": "file:/icons/n8n-nodes-base/dist/nodes/Microsoft/ToDo/todo.svg",
+  "n8n-nodes-base.citrixAdc": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/Netscaler/ADC/netscaler.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/Netscaler/ADC/netscaler.dark.svg"
+  },
+  "n8n-nodes-base.oracleDatabase": "file:/icons/n8n-nodes-base/dist/nodes/Oracle/Sql/oracle.svg",
+  "n8n-nodes-base.aggregate": "file:/icons/n8n-nodes-base/dist/nodes/Transform/Aggregate/aggregate.svg",
+  "n8n-nodes-base.limit": "file:/icons/n8n-nodes-base/dist/nodes/Transform/Limit/limit.svg",
+  "n8n-nodes-base.removeDuplicates": "file:/icons/n8n-nodes-base/dist/nodes/Transform/RemoveDuplicates/removeDuplicates.svg",
+  "n8n-nodes-base.sort": "file:/icons/n8n-nodes-base/dist/nodes/Transform/Sort/sort.svg",
+  "n8n-nodes-base.splitOut": "file:/icons/n8n-nodes-base/dist/nodes/Transform/SplitOut/splitOut.svg",
+  "n8n-nodes-base.summarize": "file:/icons/n8n-nodes-base/dist/nodes/Transform/Summarize/summarize.svg",
+  "n8n-nodes-base.venafiTlsProtectDatacenter": "file:/icons/n8n-nodes-base/dist/nodes/Venafi/venafi.svg",
+  "n8n-nodes-base.venafiTlsProtectDatacenterTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Venafi/venafi.svg",
+  "n8n-nodes-base.venafiTlsProtectCloud": "file:/icons/n8n-nodes-base/dist/nodes/Venafi/venafi.svg",
+  "n8n-nodes-base.venafiTlsProtectCloudTrigger": "file:/icons/n8n-nodes-base/dist/nodes/Venafi/venafi.svg",
+  "n8n-nodes-base.googleFirebaseCloudFirestore": "file:/icons/n8n-nodes-base/dist/nodes/Google/Firebase/CloudFirestore/googleFirebaseCloudFirestore.png",
+  "n8n-nodes-base.googleFirebaseRealtimeDatabase": "file:/icons/n8n-nodes-base/dist/nodes/Google/Firebase/RealtimeDatabase/googleFirebaseRealtimeDatabase.svg",
+  "@n8n/n8n-nodes-langchain.chatTrigger": "fa:comments",
+  "@n8n/n8n-nodes-langchain.mcpTrigger": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/mcp/mcp.svg",
+  "@n8n/n8n-nodes-langchain.agent": "fa:robot",
+  "@n8n/n8n-nodes-langchain.chainLlm": "fa:link",
+  "@n8n/n8n-nodes-langchain.informationExtractor": "fa:project-diagram",
+  "@n8n/n8n-nodes-langchain.chainRetrievalQa": "fa:link",
+  "@n8n/n8n-nodes-langchain.sentimentAnalysis": "fa:balance-scale-left",
+  "@n8n/n8n-nodes-langchain.chainSummarization": "fa:link",
+  "@n8n/n8n-nodes-langchain.textClassifier": "fa:tags",
+  "@n8n/n8n-nodes-langchain.code": "fa:code",
+  "@n8n/n8n-nodes-langchain.knowledgeBase": "fa:book",
+  "n8n-nodes-base.jsfRequest": "fa:plug",
+  "@n8n/n8n-nodes-langchain.chat": "fa:comments",
+  "@n8n/n8n-nodes-langchain.modelSelector": "fa:map-signs",
+  "@n8n/n8n-nodes-langchain.lmChatJoyBuilder": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatJoyBuilder/joybuilder.svg",
+  "@n8n/n8n-nodes-langchain.lmChatAnthropic": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LMChatAnthropic/anthropic.svg",
+  "@n8n/n8n-nodes-langchain.lmChatAzureOpenAi": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatAzureOpenAi/azure.svg",
+  "@n8n/n8n-nodes-langchain.lmChatAwsBedrock": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatAwsBedrock/bedrock.svg",
+  "@n8n/n8n-nodes-langchain.lmChatCohere": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatCohere/cohere.svg",
+  "@n8n/n8n-nodes-langchain.lmChatDeepSeek": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatDeepSeek/deepseek.svg",
+  "@n8n/n8n-nodes-langchain.lmChatGoogleGemini": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatGoogleGemini/google.svg",
+  "@n8n/n8n-nodes-langchain.lmChatGoogleVertex": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatGoogleVertex/google.svg",
+  "@n8n/n8n-nodes-langchain.lmChatGroq": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatGroq/groq.svg",
+  "@n8n/n8n-nodes-langchain.lmChatMistralCloud": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatMistralCloud/mistral.svg",
+  "@n8n/n8n-nodes-langchain.lmChatLemonade": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LMChatLemonade/lemonade.svg",
+  "@n8n/n8n-nodes-langchain.lmChatOllama": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LMChatOllama/ollama.svg",
+  "@n8n/n8n-nodes-langchain.lmChatOpenRouter": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatOpenRouter/openrouter.svg",
+  "@n8n/n8n-nodes-langchain.lmChatVercelAiGateway": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatVercelAiGateway/vercel.dark.svg",
+  "@n8n/n8n-nodes-langchain.lmChatXAiGrok": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LmChatXAiGrok/logo.dark.svg",
+  "@n8n/n8n-nodes-langchain.lmChatOpenAi": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LMChatOpenAi/openAiLight.svg",
+  "@n8n/n8n-nodes-langchain.lmLemonade": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/llms/LMLemonade/lemonade.svg",
+  "@n8n/n8n-nodes-langchain.toolCode": "fa:code",
+  "@n8n/n8n-nodes-langchain.toolWorkflow": "fa:network-wired",
+  "n8n-nodes-base.httpRequestTool": {
+    "light": "file:/icons/n8n-nodes-base/dist/nodes/HttpRequest/httprequest.svg",
+    "dark": "file:/icons/n8n-nodes-base/dist/nodes/HttpRequest/httprequest.dark.svg"
+  },
+  "@n8n/n8n-nodes-langchain.mcpClientTool": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/mcp/mcp.svg",
+  "n8n-nodes-base.knowledgeBaseTool": "fa:book",
+  "@n8n/n8n-nodes-langchain.vectorStoreInMemory": "fa:database",
+  "n8n-nodes-base.cryptoTool": "fa:key",
+  "n8n-nodes-base.dateTimeTool": "fa:clock",
+  "n8n-nodes-base.compressionTool": "fa:file-archive",
+
+  "@n8n/n8n-nodes-langchain.documentDefaultDataLoader": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/document_loaders/DocumentDefaultDataLoader/binary.svg",
+  "@n8n/n8n-nodes-langchain.documentGithubLoader": "file:/icons/@n8n/n8n-nodes-langchain/dist/nodes/document_loaders/DocumentGithubLoader/github.svg",
+
+  "@n8n/n8n-nodes-langchain.retrieverContextualCompression": "fa:box-open",
+  "@n8n/n8n-nodes-langchain.retrieverMultiQuery": "fa:box-open",
+  "@n8n/n8n-nodes-langchain.retrieverVectorStore": "fa:box-open",
+  "@n8n/n8n-nodes-langchain.retrieverWorkflow": "fa:box-open",
+
+  "@n8n/n8n-nodes-langchain.textSplitterCharacterTextSplitter": "fa:grip-lines-vertical",
+  "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter": "fa:grip-lines-vertical",
+  "@n8n/n8n-nodes-langchain.textSplitterTokenSplitter": "fa:grip-lines-vertical",
+
+  "@n8n/n8n-nodes-langchain.memoryBufferWindow": "fa:database",
+  "@n8n/n8n-nodes-langchain.memoryManager": "fa:database",
+
+  "@n8n/n8n-nodes-langchain.outputParserStructured": "fa:code",
+  "@n8n/n8n-nodes-langchain.outputParserItemList": "fa:bars",
+  "@n8n/n8n-nodes-langchain.outputParserAutofixing": "fa:tools"
+
+}
+

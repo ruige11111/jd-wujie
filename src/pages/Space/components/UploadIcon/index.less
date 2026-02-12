@@ -1,0 +1,82 @@
+.uploadWrapper {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+}
+
+.avatarUploader {
+  .hoverMask {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+    cursor: pointer;
+    z-index: 1;
+    margin-top: 0 !important;
+  }
+  &:hover {
+    .hoverMask {
+      opacity: 1;
+    }
+  }
+  :global {
+    .jd-upload-select {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      overflow: hidden;
+      .uploadedImage {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+    }
+  }
+}
+
+.uploadButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.defaultImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.uploadIcon {
+  font-size: 24px;
+  color: #8c8c8c;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+
+  &:hover {
+    .hoverMask {
+      opacity: 1;
+    }
+  }
+}

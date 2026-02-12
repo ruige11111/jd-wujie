@@ -1,0 +1,52 @@
+.content {
+  .viewWrapper {
+    .view {
+      margin-top: 10px;
+      border-radius: 8px;
+      width: 100%;
+      padding: 10px 15px;
+      border: 1px solid #ededec;
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+      .tag {
+        margin-bottom: 10px;
+      }
+    }
+  }
+  .copy {
+    display: flex;
+    justify-content: space-between;
+    > p {
+      color: #999;
+    }
+  }
+  :global {
+    .jd-descriptions-bordered .jd-descriptions-view > table {
+      table-layout: fixed;
+    }
+  }
+
+  :global {
+    p {
+      margin: 0px;
+    }
+  }
+}
+
+.descriptions {
+  :global {
+    .jd-descriptions-title {
+      margin-bottom: 12px;
+      margin-top: 0;
+    }
+  }
+}
+
+// 与Overview保持一致的样式
+:global {
+  .jd-descriptions-title {
+    margin-bottom: 12px;
+    margin-top: 20px;
+  }
+}

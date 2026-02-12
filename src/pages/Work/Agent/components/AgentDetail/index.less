@@ -1,0 +1,380 @@
+.detail-wrapper {
+  position: relative;
+  background-color: #fff;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 40px;
+  flex: 1;
+
+  &-con {
+    max-width: 1500px;
+    margin: 0 0 12px;
+
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex: 1;
+  }
+
+  .breadcrumb {
+    padding-bottom: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .avatarWrapper {
+    height: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 6px;
+
+    .label {
+      display: flex;
+      flex-direction: row;
+      justify-content: start;
+      align-items: center;
+    }
+    .labelText {
+      color: rgba(140, 141, 145, 1);
+      display: flex;
+      align-items: flex-start;
+      font-size: 12px;
+      font-family: PingFang-SC;
+      font-weight: 400;
+      line-height: 18px;
+      letter-spacing: 0px;
+      margin-right: 4px;
+    }
+  }
+  .base-wrapper {
+    padding: 20px;
+    border-radius: 12px;
+
+    opacity: 1;
+
+    .base-wrapper-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      .btnWrapper {
+        height: 86px;
+        .docBtn {
+          margin-right: 10px;
+          background: rgba(255, 255, 255, 1);
+          border: 1px solid rgba(220, 221, 224, 1);
+          color: rgba(28, 29, 31, 1);
+          img {
+            margin-top: -3px;
+            width: 14px;
+            height: 14px;
+            margin-right: 4px;
+          }
+        }
+      }
+    }
+
+    .base-wrapper-con {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 12px;
+      width: calc(100% - 248px);
+    }
+
+    .serverNameWrapper {
+      display: flex;
+      align-items: center;
+      .serverNameProtocol {
+        margin-right: 8px;
+        height: 20px;
+        line-height: 20px;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 4px;
+
+        .protocol-tag {
+          width: auto;
+          height: 20px;
+          padding: 0 4px;
+          display: inline-block;
+          border-radius: 4px;
+          background: #eaf1fe;
+          color: #3768fa;
+          font-size: 12px;
+          font-family: PingFang-SC;
+          font-weight: 400;
+          line-height: 20px;
+        }
+      }
+    }
+
+    .tags {
+      max-width: 500px;
+      height: 20px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 4px;
+      opacity: 1;
+      color: rgba(81, 83, 87, 1);
+      font-size: 12px;
+      font-family: PingFang-SC;
+      font-weight: 400;
+      line-height: 18px;
+      letter-spacing: 0px;
+      :global {
+        .jd-tag {
+          height: 20px;
+        }
+      }
+    }
+    .labelTags {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      margin-top: 10px;
+      .tag {
+        margin-right: 10px;
+        :global {
+          .anticon {
+            margin-right: 6px;
+          }
+        }
+      }
+      .labelRight {
+        display: flex;
+        align-items: center;
+        .item {
+          width: 15px;
+          height: 15px;
+          display: inline-block;
+          background-color: rgb(203 203 202);
+          margin-right: 8px;
+        }
+      }
+    }
+    .serverName {
+      margin-right: 8px;
+      height: 28px;
+      gap: 6px;
+      max-width: 200px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: rgba(28, 29, 31, 1);
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      font-size: 18px;
+      font-family: PingFang-SC;
+      font-weight: 600;
+      letter-spacing: 0px;
+    }
+    .icon {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 6px;
+      & > img {
+        width: 86px;
+        height: 86px;
+        border-radius: 8px;
+      }
+    }
+    .base-wrapper-desc {
+      color: #4b5b76;
+      color: rgba(140, 141, 145, 1);
+      display: flex;
+      align-items: flex-start;
+      font-size: 12px;
+      font-family: PingFang-SC;
+      font-weight: 400;
+      line-height: 18px;
+      letter-spacing: 0px;
+      span {
+        // 一行超出部分省略号
+        // overflow: hidden;
+        // text-overflow: ellipsis;
+        // white-space: nowrap;
+        cursor: pointer;
+        display: block;
+        // max-width: 600px;
+      }
+    }
+    .base-wrapper-tags {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 8px 12px;
+      flex-wrap: wrap;
+      height: 18px;
+    }
+  }
+
+  .detail-content {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+
+    &-tab {
+      flex: 1;
+      background-color: #fff;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+
+      padding: 0 20px 20px;
+      border-radius: 8px;
+      :global {
+        .ant-tabs-ink-bar {
+          background-color: #32302c;
+        }
+        .ant-tabs-tab-btn {
+          color: #32302c !important;
+          text-shadow: 0 0 0.25px #32302c !important;
+        }
+        .ant-tabs {
+          flex: 1;
+        }
+        .ant-tabs-nav-wrap {
+          padding-left: 15px;
+        }
+        .ant-tabs-content-holder {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          .ant-tabs-content {
+            min-height: 100%;
+          }
+        }
+      }
+      .content {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        padding: 0px 20px;
+      }
+      .content-empty {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: -10px;
+        .empty {
+          text-align: center;
+          font-size: 14px;
+          color: #666;
+        }
+      }
+    }
+    &-config {
+      margin-left: 20px;
+      width: 340px;
+      height: 400px;
+      background-color: #fff;
+    }
+  }
+  .tabItem {
+    font-size: 14px;
+    color: #666;
+    min-height: 200px;
+  }
+
+  .markdown {
+    width: 100%;
+    position: relative;
+    &-tit {
+      margin-bottom: 0.67em;
+      font-weight: bold;
+      padding-bottom: 0.3em;
+      font-size: 2em;
+      border-bottom: 1px solid #d1d9e0b3;
+    }
+    &-content {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+
+      .user-info {
+        color: #333;
+        display: flex;
+        align-items: center;
+        font-size: 16px;
+        margin-right: 10px;
+        > img {
+          margin-left: 0px;
+          width: 16px;
+          height: 16px;
+          border-radius: 50%;
+          overflow: hidden;
+        }
+      }
+    }
+  }
+  :global{
+    .jd-tabs-card.jd-tabs-top>.jd-tabs-nav .jd-tabs-nav-list{
+      background-color: rgba(247, 248, 250, 1);
+    }
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .detail-wrapper-con {
+    max-width: 1300px;
+  }
+}
+@media screen and (max-width: 1400px) {
+  .detail-wrapper-con {
+    max-width: 1200px;
+  }
+}
+
+/* 面包屑导航容器 */
+.breadcrumbContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* 元素间距 */
+  box-sizing: border-box;
+  min-width: 1336px;
+  height: 58px;
+  padding-left: 24px; /* 左侧内边距 */
+  font-family: 'PingFang-SC';
+  background-color: rgb(255, 255, 255);
+  border-width: 0px 0px 1px 0px;
+  border-style: solid;
+  border-color: #e6e7eb; /* 底部分割线 */
+}
+
+/* 面包屑链接文本样式 - 可点击的上级页面 */
+.breadcrumbLink {
+  font-size: 12px;
+  line-height: 1.5;
+  a {
+    color: rgba(140, 141, 145, 1);
+  }
+}
+
+/* 面包屑分隔符图标 */
+.separatorIcon {
+  width: 12px;
+  height: 12px; /* 固定尺寸防止图片变形 */
+}
+
+/* 面包屑当前页面文本样式 */
+.breadcrumbCurrent {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgb(28, 29, 31); /* 深色表示当前页面 */
+}

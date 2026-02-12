@@ -1,0 +1,316 @@
+.createDrawer {
+  :global {
+    .ant-drawer-header {
+      padding: 16px 24px;
+      border-bottom: 1px solid #f0f0f0;
+
+      .ant-drawer-title {
+        font-size: 16px;
+        font-weight: 500;
+      }
+    }
+
+    .ant-drawer-body {
+      padding: 24px;
+      overflow-y: auto;
+    }
+
+    .ant-drawer-footer {
+      border-top: 1px solid #f0f0f0;
+      padding: 16px 24px;
+      text-align: right;
+    }
+
+    .ant-form-item-label > label {
+      font-weight: 500;
+    }
+
+    .ant-form-item-required::before {
+      color: #ff4d4f !important;
+    }
+  }
+
+  .closeButton {
+    margin-right: -12px;
+  }
+
+  .drawerFooter {
+    text-align: right;
+
+    button {
+      min-width: 80px;
+    }
+  }
+
+  // 创建方式选择
+  .createTypeContainer {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+
+    .createTypeCard {
+      flex: 1;
+      border: 1px solid #f0f0f0;
+      border-radius: 8px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.3s;
+
+      &:hover {
+        border-color: #1677ff;
+      }
+
+      &.active {
+        border-color: #1677ff;
+        background-color: #f0f7ff;
+      }
+
+      .createTypeImage {
+        height: 120px;
+        background-color: #f5f7fa;
+        border-radius: 4px;
+        margin-bottom: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+
+        .waitingTag {
+          position: absolute;
+          top: 8px;
+          right: 8px;
+          background-color: rgba(0, 0, 0, 0.5);
+          color: #fff;
+          padding: 2px 8px;
+          border-radius: 4px;
+          font-size: 12px;
+        }
+      }
+
+      .createTypeTitle {
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 8px;
+        text-align: center;
+        position: relative;
+
+        .infoIcon {
+          margin-left: 6px;
+          color: #1677ff;
+          font-size: 14px;
+          cursor: pointer;
+
+          &:hover {
+            color: #4096ff;
+          }
+        }
+      }
+
+      .createTypeDesc {
+        font-size: 14px;
+        color: rgba(0, 0, 0, 0.45);
+        text-align: center;
+      }
+    }
+  }
+
+  // 表单项样式
+  .formItem {
+    margin-bottom: 24px;
+  }
+
+  .formRow {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+
+    .formItemHalf {
+      flex: 1;
+      margin-bottom: 0;
+    }
+
+    .repoContainer {
+      flex: 2;
+
+      .formItemRepo {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  // 分区标题
+  .sectionTitle {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: rgba(0, 0, 0, 0.85);
+  }
+
+  // 单选卡片组
+  .radioCardGroup {
+    margin-bottom: 24px;
+
+    :global {
+      .ant-radio-group {
+        display: flex;
+        gap: 16px;
+
+        .ant-radio-button-wrapper {
+          height: auto;
+          padding: 0;
+          border: 1px solid #d9d9d9;
+          border-radius: 8px !important;
+          overflow: hidden;
+
+          &::before {
+            display: none;
+          }
+
+          &.ant-radio-button-wrapper-checked {
+            border-color: #1677ff;
+
+            &::after {
+              display: block;
+              content: '';
+              position: absolute;
+              top: 0;
+              right: 0;
+              width: 0;
+              height: 0;
+              border-style: solid;
+              border-width: 0 16px 16px 0;
+              border-color: transparent #1677ff transparent transparent;
+            }
+          }
+        }
+      }
+    }
+
+    .radioCard {
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      width: 200px;
+
+      .radioCardIcon {
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        margin-right: 8px;
+      }
+    }
+  }
+
+  // 复选卡片组
+  .checkboxCardGroup {
+    margin-bottom: 24px;
+
+    :global {
+      .ant-radio-group {
+        width: 100%;
+      }
+    }
+
+    .middlewareSpace {
+      width: 100%;
+    }
+
+    .middlewareRow {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 16px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      :global {
+        .ant-radio-button-wrapper {
+          flex: 1;
+          text-align: center;
+          height: 40px;
+          line-height: 38px;
+
+          &.ant-radio-button-wrapper-checked {
+            &::after {
+              display: block;
+              content: '';
+              position: absolute;
+              top: 0;
+              right: 0;
+              width: 0;
+              height: 0;
+              border-style: solid;
+              border-width: 0 16px 16px 0;
+              border-color: transparent #1677ff transparent transparent;
+            }
+          }
+        }
+      }
+    }
+
+    .checkboxCard {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .checkboxCardContent {
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+
+  // 标签样式
+  .tagsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    .tag {
+      margin-right: 0;
+      padding: 4px 8px;
+    }
+
+    .addTagButton {
+      background-color: #fff;
+      border-style: dashed;
+      cursor: pointer;
+    }
+
+    .tagInput {
+      width: 100px;
+      margin-right: 0;
+    }
+  }
+
+  // 上传按钮样式
+  .iconUpload {
+    :global {
+      .ant-upload.ant-upload-select {
+        width: 100px;
+        height: 100px;
+        margin-right: 0;
+        margin-bottom: 0;
+      }
+    }
+
+    .uploadButton {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+
+      .uploadIcon {
+        font-size: 32px;
+        color: #d9d9d9;
+      }
+    }
+  }
+
+  // 文本域样式
+  .textarea {
+    resize: none;
+  }
+}
